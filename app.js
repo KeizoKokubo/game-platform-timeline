@@ -73,16 +73,50 @@ for(const value of decadeValues){
  b.addEventListener('click',()=>{state.decade=value;render()});
  $('#decades').append(b);decadeButtons.set(value,b);
 }
+function storyButton(item, game) {
+ const label = game ? '名作ゲーム' : '歴史の転機';
+ const button = create('button', {type:'button', class:game ? 'game-story' : 'event-story'},
+   create('small', {}, game ? item.context : label + ' · ' + item.context),
+   create('strong', {}, item.title), create('span', {'aria-hidden':'true'}, '›'));
+ button.addEventListener('click', () => {
+   opener = button;
+   const link = create('a', {href:item.source, target:'_blank', rel:'noopener noreferrer'}, '参考資料を読む');
+   $('#detail-body').replaceChildren(create('span',{class:'chip'},label),
+     create('h2',{id:'detail-title'},item.title), create('p',{class:'maker'},dateText(item.date) + ' · ' + item.context),
+     create('p',{class:'story-body'},item.body), link);
+   dialog.showModal();
+ });
+ return button;
+}
 function render(){
  for(const [v,b] of decadeButtons)b.setAttribute('aria-pressed',String(v===state.decade));
  const region=$('input[name="region"]:checked').value,kind=$('#kind').value;
  const tokens=$('#query').value.trim().split(/\s+/).map(normalize).filter(Boolean);
  const rows=platforms.map(p=>[p,dateFor(p,region)]).filter(([p,date])=>date&&(kind==='all'||p.type===kind)&&tokens.every(t=>p.search.includes(t))&&(state.decade==='all'||Math.floor(Number(date.slice(0,4))/10)*10===state.decade)).sort(([a,x],[b,y])=>chrono(x)-chrono(y)||a.name.localeCompare(b.name,'ja'));
  const summary={all:'日米の早い方',jp:'日本',us:'米国'};
- $('#count').textContent=rows.length+' / '+platforms.length+' 件 · '+summary[region]+'の発売順';
- const groups=new Map();
- for(const [p,date] of rows){const y=date.slice(0,4);if(!groups.has(y))groups.set(y,[]);groups.get(y).push(p)}
- $('#timeline').replaceChildren(...(rows.length?[...groups].map(([y,items])=>create('section',{class:'year','aria-labelledby':'year-'+y},create('h2',{id:'year-'+y},y),create('div',{class:'cards'},...items.map(card)))):[create('p',{class:'empty'},'条件に合う機種がありません。検索語や条件を変えてみてください。')]));
+ const groups = new Map();
+ function group(date) {
+   const year = date.slice(0,4);
+   if (!groups.has(year)) groups.set(year, {items:[], games:[]});
+   return groups.get(year);
+ }
+ for (const [platform, date] of rows) group(date).items.push({date, node:card(platform)});
+ function matches(item) {
+   return kind === 'all' && (state.decade === 'all' || Math.floor(Number(item.date.slice(0,4))/10)*10 === state.decade)
+     && tokens.every(token => normalize([item.title,item.context,item.body].join(' ')).includes(token));
+ }
+ const events = historyEvents.filter(matches), games = featuredGames.filter(matches);
+ for (const item of events) group(item.date).items.push({date:item.date,node:storyButton(item,false)});
+ for (const game of games) group(game.date).games.push(storyButton(game,true));
+ $('#count').textContent = 'ゲーム機 ' + rows.length + ' / ' + platforms.length + '件 · ' + summary[region] + 'の発売順 ｜ 転機 ' + events.length + '件 · 名作 ' + games.length + '本';
+ const sections = [...groups.keys()].sort().map(year => {
+   const {items,games} = groups.get(year);
+   const shelf = games.length ? create('aside',{class:'game-shelf'}, create('h3',{},'名作ゲーム'), ...games) : null;
+   return create('section',{class:'year','aria-labelledby':'year-'+year},create('h2',{id:'year-'+year},year),
+     create('div',{class:'cards'},...items.sort((a,b)=>chrono(a.date)-chrono(b.date)).map(item=>item.node)),shelf);
+ });
+ $('#timeline').replaceChildren(...(sections.length ? sections : [create('p',{class:'empty'},'条件に合う項目がありません。')]));
+
 }
 $('#query').addEventListener('input',render);$('#kind').addEventListener('change',render);
 document.querySelectorAll('input[name="region"]').forEach(e=>e.addEventListener('change',render));

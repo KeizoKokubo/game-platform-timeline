@@ -688,3 +688,127 @@ window.hardwareDetails = {
     "taglineNote": "磁石で着脱するJoy-Con 2は、対応ソフトで側面を机に当ててマウスとして使える。"
   }
 };
+
+window.historyEvents = [
+  {
+    "date": "1976",
+    "context": "米国",
+    "title": "ROMカートリッジでソフト交換",
+    "body": "フェアチャイルドのChannel Fは、ゲームのプログラムをROMに収めたカートリッジを採用した。テレビにつないだ本体を買い替えず、別の作品を買い足せる。のちの家庭用ゲーム機を支える売り方がここに見える。",
+    "source": "https://en.wikipedia.org/wiki/Fairchild_Channel_F"
+  },
+  {
+    "date": "1980-04-28",
+    "context": "日本",
+    "title": "携帯ゲームが時計と一緒にポケットへ",
+    "body": "任天堂のゲーム＆ウオッチ第1作『ボール』は、液晶ゲームと時計を手のひらサイズにまとめた。ゲームごとに専用機を持ち歩く時代から、のちにはカートリッジを替えて遊ぶゲームボーイへと形が変わっていく。",
+    "source": "https://en.wikipedia.org/wiki/Game_%26_Watch"
+  },
+  {
+    "date": "1983",
+    "context": "北米",
+    "title": "アタリショック",
+    "body": "北米では家庭用ゲームの供給が膨らみ、売れ残りと値崩れが小売店やメーカーを直撃した。一本の失敗作だけでは説明できない市場の急縮小だった。同じ年、日本ではファミコンとSG-1000が発売されている。",
+    "source": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983"
+  },
+  {
+    "date": "1988-12-04",
+    "context": "日本",
+    "title": "CD-ROMが家庭用ゲーム機へ",
+    "body": "PCエンジン用CD-ROM²が登場。大容量の光ディスクによって、長いせりふを声で聞かせたり、楽曲をCD音源で流したりできた。容量と引き換えに、読み込みを待つ時間もゲーム体験の一部になった。",
+    "source": "https://en.wikipedia.org/wiki/TurboGrafx-CD"
+  },
+  {
+    "date": "1989-03",
+    "context": "欧州",
+    "title": "WWWの構想が生まれる",
+    "body": "CERNのティム・バーナーズ＝リーが、研究資料をリンクで結ぶ仕組みを提案した。翌年にはブラウザーとサーバーが動き始める。ゲームの攻略記事や公式サイトをリンクでたどる習慣も、この仕組みの上にある。",
+    "source": "https://home.cern/science/computing/the-birth-of-the-web"
+  },
+  {
+    "date": "1997",
+    "context": "米国",
+    "title": "オンラインRPGで世界を共有",
+    "body": "PC用『Ultima Online』では、多数のプレイヤーが同じ世界に接続し、冒険のほかに取引や生産も楽しめた。自分がログアウトしても街には他のプレイヤーが残る。オンラインゲームの特徴を広く伝えた作品の一つだ。",
+    "source": "https://en.wikipedia.org/wiki/Ultima_Online"
+  },
+  {
+    "date": "1998-11-27",
+    "context": "日本",
+    "title": "ゲーム機にモデムを標準搭載",
+    "body": "国内で発売されたドリームキャストは、電話回線につなぐモデムを標準装備した。家庭のテレビからネットに接続でき、のちに『ファンタシースターオンライン』で離れたプレイヤー同士が冒険を共にした。",
+    "source": "https://en.wikipedia.org/wiki/Dreamcast"
+  },
+  {
+    "date": "1999-02",
+    "context": "日本",
+    "title": "iモード、携帯電話をネットの入口に",
+    "body": "NTTドコモのiモードは、携帯電話からメールや各種サイトを利用できるサービスとして始まった。ゲーム攻略情報を外出先で読む入口になり、後にはiアプリ対応端末でゲームそのものも楽しめるようになった。",
+    "source": "https://www.docomo.ne.jp/info/news_release/2019/10/29_00.html"
+  },
+  {
+    "date": "2007-06-29",
+    "context": "米国",
+    "title": "初代iPhone発売",
+    "body": "画面に直接触れて操作する初代iPhoneが米国で発売された。翌年のApp Store開設で、専用機を持っていない人にも、普段使う電話にゲームを追加して遊ぶ道が開けた。",
+    "source": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/"
+  }
+];
+window.featuredGames = [
+  {
+    "date": "1976",
+    "context": "アーケード → Atari VCS",
+    "title": "Breakout（ブレイクアウト）",
+    "body": "パドルで球を跳ね返してブロックを崩す。アーケードで知られた遊びがAtari VCSにも移植され、回転式パドルを使う家庭用機の楽しさを一目で説明できる作品になった。",
+    "source": "https://en.wikipedia.org/wiki/Breakout_(video_game)"
+  },
+  {
+    "date": "1980",
+    "context": "アーケード → Atari 2600",
+    "title": "パックマン",
+    "body": "迷路で追いかけっこをするパックマンは、キャラクターそのものが目印になった。Atari 2600版はアーケード版との出来に差があったものの、有名作を家で遊びたいという期待の大きさを示した。",
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_(Atari_2600_video_game)"
+  },
+  {
+    "date": "1985",
+    "context": "ファミコン／NES",
+    "title": "スーパーマリオブラザーズ",
+    "body": "走って跳ぶ操作と横に広がるコースを、家庭のテレビで何度でも練習できた。北米ではNES本体と組み合わせたセットも販売され、箱を開けて最初に遊ぶ一本になった。",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+  },
+  {
+    "date": "1989",
+    "context": "ゲームボーイ版",
+    "title": "テトリス",
+    "body": "短い時間でも遊べる落ちものパズルは携帯機と好相性。北米ではゲームボーイに同梱され、通信ケーブルがあれば二台での対戦もできた。",
+    "source": "https://en.wikipedia.org/wiki/Tetris_(Game_Boy_video_game)"
+  },
+  {
+    "date": "1991",
+    "context": "メガドライブ／Genesis",
+    "title": "ソニック・ザ・ヘッジホッグ",
+    "body": "坂やループを高速で駆け抜ける画面が、メガドライブの個性を伝えた。北米ではGenesis本体の同梱ソフトにもなり、青いハリネズミがセガの顔として定着した。",
+    "source": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)"
+  },
+  {
+    "date": "1991",
+    "context": "アーケード → スーパーファミコン",
+    "title": "ストリートファイターII",
+    "body": "ゲームセンターで人気を集めた対戦格闘が、翌1992年にスーパーファミコンへ移植された。六つの攻撃をコントローラーの六ボタンに割り当て、自宅で必殺技を練習して友人と対戦できた。",
+    "source": "https://en.wikipedia.org/wiki/Street_Fighter_II"
+  },
+  {
+    "date": "1997",
+    "context": "PlayStation",
+    "title": "ファイナルファンタジーVII（FFVII）",
+    "body": "国内のシリーズ本編がPlayStationに舞台を移した。CD-ROM三枚に収めた映像と物語は、シリーズのファンに、次に選ぶ本体としてPlayStationを意識させる理由になった。",
+    "source": "https://en.wikipedia.org/wiki/Final_Fantasy_VII"
+  },
+  {
+    "date": "2006",
+    "context": "Wii",
+    "title": "Wii Sports",
+    "body": "リモコンを振るだけでテニスやボウリングの動きを試せた。北米では本体に同梱され、ゲームに不慣れな家族にもWiiを手渡してすぐ遊び方を伝えられた。",
+    "source": "https://en.wikipedia.org/wiki/Wii_Sports"
+  }
+];
