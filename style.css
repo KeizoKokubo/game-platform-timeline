@@ -11,3 +11,6 @@ dialog{background:var(--card);color:var(--ink);border:2px solid var(--ink);borde
 @media(max-width:805px){.year{grid-template-columns:90px minmax(0,1fr)}.filters{gap:10px 15px}.search{flex-basis:100%}.hero{gap:17px}.era{font-size:clamp(33px,7vw,56px)}}
 @media(max-width:570px){.hero{grid-template-columns:1fr;gap:12px}.era{text-align:left;width:100%;font-size:43px}.hero p{margin-top:13px}.year{display:block;padding-left:24px}.year h2{margin:0;padding:4px 0 11px}.year::after{top:12px}.cards{grid-template-columns:1fr}.filters fieldset,.selector{font-size:.84rem}.decades{align-items:flex-start;gap:6px}.decades>span{font-size:.8rem;padding-top:8px}.decades button{font-size:.79rem;padding-inline:4px}.bibliography{columns:1}.mast-inner{min-height:48px}.brand{font-size:.83rem}.mast a{font-size:.73rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hardware dt { font-weight: 700; margin-top: .7rem; }
+.hardware dd { margin: .15rem 0 .6rem; }

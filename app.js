@@ -36,9 +36,23 @@ function dates(p,big=false){return create('div',{class:big?'detail-dates':'date-
 function title(p,tag,id){return create(tag,id?{id}:{},p.name,p.alias?create('span',{class:'alias'},'（'+p.alias+'）'):null)}
 const dialog=$('#detail'); let opener=null;
 function sourceLink(key){const [name,href]=sources[key];return create('a',{href,target:'_blank',rel:'noopener noreferrer'},name)}
+function hardwareSection(p) {
+ const details = hardwareDetails[p.id];
+ if (!details) return [];
+ const museum = p.id === 'brown-box' || p.id === 'odyssey';
+ const href = museum ? sources[p.id === 'brown-box' ? 'brown' : 'odyssey'][1]
+   : 'https://en.wikipedia.org/wiki/' + encodeURIComponent(details.article.replaceAll(' ', '_'));
+ const link = create('a', {href, target:'_blank', rel:'noopener noreferrer'},
+   museum ? '実機の写真を見る（スミソニアン博物館）' : '本体の外観を見る（英語版Wikipedia）');
+ const fields = [['CPU・制御回路', details.cpu], ['メモリ', details.memory],
+   ['ハードウェアの特徴', details.feature], [p.proto ? '試作時の遊び' : '代表的なゲーム', details.games]];
+ return [create('p', {}, link), create('h3', {}, '主な仕様とゲーム'),
+   create('dl', {class:'hardware'}, ...fields.flatMap(([label, value]) =>
+     [create('dt', {}, label), create('dd', {}, value)]))];
+}
 function show(p,button,update=true){
  opener=button||opener;
- $('#detail-body').replaceChildren(create('span',{class:'chip '+p.type},types[p.type]),title(p,'h2','detail-title'),create('p',{class:'maker'},p.maker),icon(p.type),dates(p,true),create('h3',{},'概要'),create('p',{},p.description),create('h3',{},'参考資料'),create('ul',{},...p.refs.map(key=>create('li',{},sourceLink(key)))));
+ $('#detail-body').replaceChildren(create('span',{class:'chip '+p.type},types[p.type]),title(p,'h2','detail-title'),create('p',{class:'maker'},p.maker),icon(p.type),dates(p,true),create('h3',{},'概要'),create('p',{},p.description),...hardwareSection(p),create('h3',{},'参考資料'),create('ul',{},...p.refs.map(key=>create('li',{},sourceLink(key)))));
  if(!dialog.open)dialog.showModal();
  if(update)history.replaceState(null,'','#機種='+p.id);
 }

@@ -91,3 +91,468 @@ ps5|PlayStation 5||ソニー・インタラクティブエンタテインメン�
 switch-oled|Nintendo Switch（有機ELモデル）|Nintendo Switch – OLED Model|任天堂|B|2021-10-08|2021-10-08||有機EL画面と幅広いスタンドを採用したSwitch系モデル。新世代ではなく、初代Switchのソフトを共用する。|n,nen
 switch2|Nintendo Switch 2||任天堂|B|2025-06-05|2025-06-05||据置・携帯の両用を引き継いだ後継機。磁力で着脱するJoy-Con 2などを導入した。|switch2,n
 `.trim().split('\n').map(line=>line.split('|'));
+
+window.hardwareDetails = {
+  "brown-box": {
+    "article": "Magnavox Odyssey",
+    "cpu": "個別トランジスタによる回路",
+    "memory": "汎用RAMなし",
+    "feature": "テレビ上の光点をダイヤルで操作",
+    "games": "卓球（試作ゲーム）"
+  },
+  "odyssey": {
+    "article": "Magnavox Odyssey",
+    "cpu": "ディスクリート回路",
+    "memory": "汎用RAMなし",
+    "feature": "テレビに色付きのシートを重ねて遊ぶ",
+    "games": "Table Tennis、Cat and Mouse"
+  },
+  "home-pong": {
+    "article": "Pong",
+    "cpu": "Pong専用LSI",
+    "memory": "汎用RAMなし",
+    "feature": "ダイヤルでパドルを上下させる",
+    "games": "Pong（内蔵）"
+  },
+  "channel-f": {
+    "article": "Fairchild Channel F",
+    "cpu": "Fairchild F8",
+    "memory": "画面用2 KB",
+    "feature": "ひねる・押す操作ができるスティック",
+    "games": "Hockey、Tennis"
+  },
+  "rca-studio-ii": {
+    "article": "RCA Studio II",
+    "cpu": "RCA CDP1802",
+    "memory": "512 B",
+    "feature": "本体左右のテンキーで2人プレイ",
+    "games": "Bowling、Freeway"
+  },
+  "color-tv-game-6": {
+    "article": "Color TV-Game",
+    "cpu": "専用LSI",
+    "memory": "汎用RAMなし",
+    "feature": "本体のダイヤルで6種類のゲームを操作",
+    "games": "テニス、ホッケー"
+  },
+  "atari-2600": {
+    "article": "Atari 2600",
+    "cpu": "MOS 6507",
+    "memory": "128 B",
+    "feature": "TIAチップでテレビの走査に合わせて描画",
+    "games": "Adventure、Pitfall!"
+  },
+  "odyssey2": {
+    "article": "Magnavox Odyssey 2",
+    "cpu": "Intel 8048",
+    "memory": "CPU内64 B＋外部128 B",
+    "feature": "薄膜式キーボードを内蔵",
+    "games": "K.C. Munchkin!"
+  },
+  "cassette-vision": {
+    "article": "Cassette Vision",
+    "cpu": "カセットごとに異なるゲーム用チップ",
+    "memory": "カセット側に搭載（作品別）",
+    "feature": "本体側にレバーとダイヤルを装備",
+    "games": "きこりの与作、バトルベーダー"
+  },
+  "intellivision": {
+    "article": "Intellivision",
+    "cpu": "General Instrument CP1610",
+    "memory": "作業用16ビットRAM 352ワードほか",
+    "feature": "16方向ディスクとテンキーを備える",
+    "games": "Astrosmash、Utopia"
+  },
+  "game-and-watch": {
+    "article": "Game & Watch",
+    "cpu": "シャープ製4ビットマイコン（機種別）",
+    "memory": "マイコン内蔵（機種別）",
+    "feature": "液晶上の決まった絵柄を点灯",
+    "games": "ボール、ドンキーコング"
+  },
+  "colecovision": {
+    "article": "ColecoVision",
+    "cpu": "Z80A",
+    "memory": "主RAM 1 KB、映像用16 KB",
+    "feature": "テンキー付きコントローラー",
+    "games": "Donkey Kong、Zaxxon"
+  },
+  "vectrex": {
+    "article": "Vectrex",
+    "cpu": "Motorola 6809",
+    "memory": "1 KB",
+    "feature": "内蔵CRTに線を直接描く",
+    "games": "Mine Storm、Star Castle"
+  },
+  "famicom": {
+    "article": "Family Computer",
+    "cpu": "リコー RP2A03",
+    "memory": "主RAM 2 KB",
+    "feature": "PPUが背景とスプライトを描画",
+    "games": "スーパーマリオブラザーズ、ドンキーコング"
+  },
+  "sg-1000": {
+    "article": "SG-1000",
+    "cpu": "Z80互換",
+    "memory": "主RAM 1 KB、映像用16 KB",
+    "feature": "カートリッジ交換式",
+    "games": "サファリハンティング、ガールズガーデン"
+  },
+  "atari-2800": {
+    "article": "Atari 2800",
+    "cpu": "MOS 6507",
+    "memory": "128 B",
+    "feature": "スティックとパドルの機能を一体化",
+    "games": "Space Invaders、Pac-Man"
+  },
+  "super-cassette-vision": {
+    "article": "Super Cassette Vision",
+    "cpu": "NEC μPD7801G",
+    "memory": "映像用4 KB",
+    "feature": "本体にコントローラーを収納",
+    "games": "アストロウォーズ、ドラゴンボール ドラゴン大秘境"
+  },
+  "mark-iii": {
+    "article": "Master System",
+    "cpu": "Z80互換",
+    "memory": "主RAM 8 KB、映像用16 KB",
+    "feature": "マイカードとカートリッジに対応（国内マークIII）",
+    "games": "ファンタシースター、アレックスキッドのミラクルワールド"
+  },
+  "fds": {
+    "article": "Famicom Disk System",
+    "cpu": "ファミコン本体のCPUを使用",
+    "memory": "アダプタに主RAM 32 KB、画像用8 KB",
+    "feature": "書き換え可能なディスクカード",
+    "games": "ゼルダの伝説、メトロイド"
+  },
+  "atari-7800": {
+    "article": "Atari 7800",
+    "cpu": "6502系",
+    "memory": "4 KB",
+    "feature": "MARIAチップによる描画",
+    "games": "Food Fight、Ballblazer"
+  },
+  "pc-engine": {
+    "article": "TurboGrafx-16",
+    "cpu": "HuC6280",
+    "memory": "主RAM 8 KB、映像用64 KB",
+    "feature": "薄型のHuカードを採用",
+    "games": "THE 功夫、PC原人"
+  },
+  "pc-engine-cd": {
+    "article": "TurboGrafx-CD",
+    "cpu": "PCエンジン本体のHuC6280",
+    "memory": "初代CD-ROM²の追加RAM 64 KB、ADPCM用64 KB",
+    "feature": "CD音源と音声再生",
+    "games": "イースI・II、天外魔境 ZIRIA"
+  },
+  "megadrive": {
+    "article": "Sega Genesis",
+    "cpu": "Motorola 68000、補助Z80",
+    "memory": "主RAM 64 KB、映像用64 KB",
+    "feature": "YM2612によるFM音源",
+    "games": "ソニック・ザ・ヘッジホッグ、ベア・ナックル"
+  },
+  "game-boy": {
+    "article": "Game Boy",
+    "cpu": "シャープ製SM83コア",
+    "memory": "作業用8 KB、映像用8 KB",
+    "feature": "160×144ドット・4階調の液晶",
+    "games": "テトリス、ポケットモンスター 赤・緑"
+  },
+  "lynx": {
+    "article": "Atari Lynx",
+    "cpu": "65C02系",
+    "memory": "64 KB",
+    "feature": "左右を反転して持てるカラー携帯機",
+    "games": "California Games、Blue Lightning"
+  },
+  "game-gear": {
+    "article": "Game Gear",
+    "cpu": "Z80互換",
+    "memory": "主RAM 8 KB、映像用16 KB",
+    "feature": "バックライト付きカラー液晶",
+    "games": "コラムス、ソニック＆テイルス"
+  },
+  "super-famicom": {
+    "article": "Super Nintendo Entertainment System",
+    "cpu": "リコー 5A22",
+    "memory": "作業用128 KB、映像用64 KB",
+    "feature": "モード7で背景を回転・拡大縮小",
+    "games": "スーパーマリオワールド、F-ZERO"
+  },
+  "neo-geo": {
+    "article": "Neo Geo (system)",
+    "cpu": "Motorola 68000、補助Z80",
+    "memory": "主RAM 64 KB",
+    "feature": "業務用MVSと同系統の基板構成",
+    "games": "餓狼伝説、メタルスラッグ"
+  },
+  "pc-engine-gt": {
+    "article": "TurboExpress",
+    "cpu": "HuC6280",
+    "memory": "主RAM 8 KB、映像用64 KB",
+    "feature": "PCエンジンのHuカードを携帯して遊べる",
+    "games": "PC原人、ボンバーマン"
+  },
+  "mega-cd": {
+    "article": "Sega CD",
+    "cpu": "追加のMotorola 68000",
+    "memory": "プログラム用512 KB、ワードRAM 256 KB",
+    "feature": "画像の回転・拡大縮小用回路を追加",
+    "games": "ソニック・ザ・ヘッジホッグCD、シルフィード"
+  },
+  "3do": {
+    "article": "3DO Interactive Multiplayer",
+    "cpu": "ARM60",
+    "memory": "主RAM 2 MB、映像用1 MB",
+    "feature": "CD-ROMと専用画像処理チップ",
+    "games": "Road Rash、The Need for Speed"
+  },
+  "jaguar": {
+    "article": "Atari Jaguar",
+    "cpu": "Motorola 68000、Tom・Jerryに処理コア",
+    "memory": "2 MB",
+    "feature": "専用チップが画像・音声を分担",
+    "games": "Tempest 2000、Alien vs Predator"
+  },
+  "playdia": {
+    "article": "Playdia",
+    "cpu": "東芝製TLCS-870系",
+    "memory": "構成別の容量は未確認",
+    "feature": "赤外線コントローラーで映像の展開を選ぶ",
+    "games": "ドラゴンボールZ 真サイヤ人絶滅計画 地球編"
+  },
+  "saturn": {
+    "article": "Sega Saturn",
+    "cpu": "日立SH-2を2基",
+    "memory": "主RAM 2 MB",
+    "feature": "VDP1・VDP2が図形と背景を分担",
+    "games": "バーチャファイター2、NiGHTS"
+  },
+  "32x": {
+    "article": "32X",
+    "cpu": "日立SH-2を2基追加",
+    "memory": "主RAM 256 KB、画像用256 KB",
+    "feature": "本体と拡張機の映像を合成",
+    "games": "バーチャレーシング デラックス、スター・ウォーズ アーケード"
+  },
+  "playstation": {
+    "article": "PlayStation (console)",
+    "cpu": "MIPS R3000A互換",
+    "memory": "主RAM 2 MB、映像用1 MB",
+    "feature": "GTEが3D座標演算を支援",
+    "games": "リッジレーサー、ファイナルファンタジーVII"
+  },
+  "virtual-boy": {
+    "article": "Virtual Boy",
+    "cpu": "NEC V810",
+    "memory": "作業用64 KB",
+    "feature": "左右別々の赤色LED表示で立体視",
+    "games": "マリオズテニス、バーチャルボーイワリオランド"
+  },
+  "pippin": {
+    "article": "Apple Pippin",
+    "cpu": "PowerPC 603",
+    "memory": "標準6 MB（映像と共用）",
+    "feature": "CD-ROMから起動するMacintosh系の設計",
+    "games": "Gundam Virtual Modeler"
+  },
+  "nintendo64": {
+    "article": "Nintendo 64",
+    "cpu": "NEC VR4300",
+    "memory": "標準4 MB、増設時8 MB",
+    "feature": "アナログの3Dスティックを搭載",
+    "games": "スーパーマリオ64、ゼルダの伝説 時のオカリナ"
+  },
+  "gbc": {
+    "article": "Game Boy Color",
+    "cpu": "SM83系",
+    "memory": "作業用32 KB、映像用16 KB",
+    "feature": "カラー表示と初代ゲームボーイ互換",
+    "games": "ポケットモンスター クリスタルバージョン"
+  },
+  "neo-geo-pocket": {
+    "article": "Neo Geo Pocket",
+    "cpu": "東芝TLCS-900/H、音声用Z80系",
+    "memory": "主RAM 12 KB",
+    "feature": "モノクロ8階調液晶",
+    "games": "キング・オブ・ファイターズR-1"
+  },
+  "dreamcast": {
+    "article": "Dreamcast",
+    "cpu": "日立SH-4",
+    "memory": "主RAM 16 MB、映像用8 MB",
+    "feature": "GD-ROMと液晶付きビジュアルメモリ",
+    "games": "ソニックアドベンチャー、シェンムー"
+  },
+  "wonderswan": {
+    "article": "WonderSwan",
+    "cpu": "NEC V30MZ",
+    "memory": "16 KB",
+    "feature": "縦持ち・横持ち両方に対応",
+    "games": "グンペイ、チョコボの不思議なダンジョン for ワンダースワン"
+  },
+  "neo-geo-pocket-color": {
+    "article": "Neo Geo Pocket Color",
+    "cpu": "東芝TLCS-900/H、音声用Z80系",
+    "memory": "主RAM 12 KB",
+    "feature": "160×152ドットのカラー液晶",
+    "games": "SNK VS. CAPCOM 激突カードファイターズ"
+  },
+  "ps2": {
+    "article": "PlayStation 2",
+    "cpu": "Emotion Engine",
+    "memory": "主RAM 32 MB、描画用4 MB",
+    "feature": "DVD-ROMとGraphics Synthesizerを採用",
+    "games": "ファイナルファンタジーX、ICO"
+  },
+  "wonderswan-color": {
+    "article": "WonderSwan Color",
+    "cpu": "NEC V30MZ",
+    "memory": "64 KB",
+    "feature": "4096色から最大241色を同時表示",
+    "games": "ファイナルファンタジー、ロマンシング サ・ガ"
+  },
+  "gba": {
+    "article": "Game Boy Advance",
+    "cpu": "ARM7TDMI",
+    "memory": "作業用256 KB＋内蔵32 KB",
+    "feature": "240×160ドットの液晶とL・Rボタン",
+    "games": "黄金の太陽 開かれし封印、メトロイド フュージョン"
+  },
+  "gamecube": {
+    "article": "GameCube",
+    "cpu": "IBM Gekko",
+    "memory": "主メモリ24 MB、補助16 MB",
+    "feature": "8 cmの専用光ディスク",
+    "games": "大乱闘スマッシュブラザーズDX、ピクミン"
+  },
+  "xbox": {
+    "article": "Xbox (console)",
+    "cpu": "Intel製Pentium III系",
+    "memory": "64 MB（映像と共用）",
+    "feature": "ハードディスクとLAN端子を標準搭載",
+    "games": "Halo、Project Gotham Racing"
+  },
+  "gba-sp": {
+    "article": "Game Boy Advance SP",
+    "cpu": "ARM7TDMI",
+    "memory": "作業用256 KB＋内蔵32 KB",
+    "feature": "折りたたみ式。初期型はフロントライト付き",
+    "games": "ポケットモンスター ファイアレッド・リーフグリーン"
+  },
+  "nintendo-ds": {
+    "article": "Nintendo DS",
+    "cpu": "ARM946E-S、ARM7TDMI",
+    "memory": "主RAM 4 MB",
+    "feature": "上下2画面と下画面のタッチ操作",
+    "games": "nintendogs、おいでよ どうぶつの森"
+  },
+  "psp": {
+    "article": "PlayStation Portable",
+    "cpu": "MIPS系Allegrex",
+    "memory": "初期型32 MB、PSP-2000以降64 MB",
+    "feature": "UMD光ディスクを採用（PSP goを除く）",
+    "games": "モンスターハンターポータブル 2nd G"
+  },
+  "xbox360": {
+    "article": "Xbox 360",
+    "cpu": "IBM Xenon",
+    "memory": "512 MB（映像と共用）",
+    "feature": "GPUに10 MBのeDRAMを併設",
+    "games": "Halo 3、Gears of War"
+  },
+  "ps3": {
+    "article": "PlayStation 3",
+    "cpu": "Cell Broadband Engine",
+    "memory": "主RAM 256 MB、映像用256 MB",
+    "feature": "Blu-ray DiscとRSXを搭載",
+    "games": "リトルビッグプラネット、グランツーリスモ5"
+  },
+  "wii": {
+    "article": "Wii",
+    "cpu": "IBM Broadway",
+    "memory": "内蔵24 MB＋外部64 MB",
+    "feature": "Wiiリモコンで動きと指し示す位置を検出",
+    "games": "Wii Sports、スーパーマリオギャラクシー"
+  },
+  "3ds": {
+    "article": "Nintendo 3DS",
+    "cpu": "ARM11系",
+    "memory": "初代128 MB",
+    "feature": "上画面で裸眼立体視",
+    "games": "スーパーマリオ 3Dランド、とびだせ どうぶつの森"
+  },
+  "vita": {
+    "article": "PlayStation Vita",
+    "cpu": "ARM Cortex-A9（4コア）",
+    "memory": "主RAM 512 MB、映像用128 MB",
+    "feature": "背面タッチパッドと左右のアナログスティック",
+    "games": "GRAVITY DAZE、ペルソナ4 ザ・ゴールデン"
+  },
+  "wii-u": {
+    "article": "Wii U",
+    "cpu": "IBM Espresso",
+    "memory": "2 GB",
+    "feature": "画面付きGamePadに無線で映像を転送",
+    "games": "スプラトゥーン、マリオカート8"
+  },
+  "ps4": {
+    "article": "PlayStation 4",
+    "cpu": "AMD Jaguar（8コア）",
+    "memory": "GDDR5 8 GB（初期型）",
+    "feature": "タッチパッド付きのDUALSHOCK 4",
+    "games": "Bloodborne、Horizon Zero Dawn"
+  },
+  "xbox-one": {
+    "article": "Xbox One",
+    "cpu": "AMD Jaguar（8コア）",
+    "memory": "初期型DDR3 8 GB、ESRAM 32 MB",
+    "feature": "Blu-rayドライブとHDMI入力",
+    "games": "Forza Motorsport 5、Sunset Overdrive"
+  },
+  "switch": {
+    "article": "Nintendo Switch",
+    "cpu": "NVIDIA Tegra X1系",
+    "memory": "4 GB",
+    "feature": "着脱式Joy-Conとテレビ出力用ドック",
+    "games": "ゼルダの伝説 ブレス オブ ザ ワイルド、スーパーマリオ オデッセイ"
+  },
+  "switch-lite": {
+    "article": "Nintendo Switch Lite",
+    "cpu": "NVIDIA Tegra X1系",
+    "memory": "4 GB",
+    "feature": "操作部を一体化した携帯専用機",
+    "games": "あつまれ どうぶつの森、ポケットモンスター ソード・シールド"
+  },
+  "xbox-series": {
+    "article": "Xbox Series X and Series S",
+    "cpu": "AMD Zen 2（8コア）",
+    "memory": "Series Xは16 GB、Series Sは10 GB",
+    "feature": "両機ともNVMe SSDを内蔵",
+    "games": "Forza Horizon 5、Halo Infinite"
+  },
+  "ps5": {
+    "article": "PlayStation 5",
+    "cpu": "AMD Zen 2（8コア）",
+    "memory": "GDDR6 16 GB（初期型）",
+    "feature": "専用SSDとDualSenseのアダプティブトリガー",
+    "games": "Astro’s Playroom、Demon’s Souls"
+  },
+  "switch-oled": {
+    "article": "Nintendo Switch OLED",
+    "cpu": "NVIDIA Tegra X1系",
+    "memory": "4 GB",
+    "feature": "7インチ有機EL画面と幅広いスタンド",
+    "games": "メトロイド ドレッド、スプラトゥーン3"
+  },
+  "switch2": {
+    "article": "Nintendo Switch 2",
+    "cpu": "NVIDIA製カスタムプロセッサー",
+    "memory": "12 GB",
+    "feature": "7.9インチ・1920×1080の液晶、磁力で装着するJoy-Con 2",
+    "games": "マリオカート ワールド、ドンキーコング バナンザ"
+  }
+};
