@@ -14,3 +14,5 @@ dialog{background:var(--card);color:var(--ink);border:2px solid var(--ink);borde
 
 .hardware dt { font-weight: 700; margin-top: .7rem; }
 .hardware dd { margin: .15rem 0 .6rem; }
+
+.card .tagline { margin: .25rem 0 .6rem; font-weight: 600; line-height: 1.5; color: #674429; }

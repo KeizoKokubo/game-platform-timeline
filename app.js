@@ -65,7 +65,7 @@ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 function card(p){
  const button=create('button',{class:'open',type:'button','aria-label':p.name+'の詳細'},'詳細 →');
  button.addEventListener('click',()=>show(p,button));
- return create('article',{class:'card','data-id':p.id},create('span',{class:'chip '+p.type},types[p.type]),title(p,'h3'),create('div',{class:'card-line'},icon(p.type),dates(p)),button);
+ return create('article',{class:'card','data-id':p.id},create('span',{class:'chip '+p.type},types[p.type]),title(p,'h3'),create('p',{class:'tagline'},hardwareDetails[p.id].tagline),create('div',{class:'card-line'},icon(p.type),dates(p)),button);
 }
 const decadeButtons=new Map();
 for(const value of decadeValues){
