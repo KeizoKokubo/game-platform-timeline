@@ -99,7 +99,8 @@ window.hardwareDetails = {
     "memory": "汎用RAMなし",
     "feature": "テレビ上の光点をダイヤルで操作",
     "games": "卓球（試作ゲーム）",
-    "tagline": "茶色い箱が、テレビに卓球を教えた"
+    "tagline": "茶色い箱が、テレビに卓球を教えた",
+    "taglineNote": "木目調の試作機をテレビにつなぎ、ダイヤルで光点を動かして卓球を遊べた。"
   },
   "odyssey": {
     "article": "Magnavox Odyssey",
@@ -107,7 +108,8 @@ window.hardwareDetails = {
     "memory": "汎用RAMなし",
     "feature": "テレビに色付きのシートを重ねて遊ぶ",
     "games": "Table Tennis、Cat and Mouse",
-    "tagline": "コートの設営は、テレビにシートをぺたり"
+    "tagline": "コートの設営は、テレビにシートをぺたり",
+    "taglineNote": "透明なシートをテレビ画面に貼り、白い光点にコートや舞台を足した。"
   },
   "home-pong": {
     "article": "Pong",
@@ -115,7 +117,8 @@ window.hardwareDetails = {
     "memory": "汎用RAMなし",
     "feature": "ダイヤルでパドルを上下させる",
     "games": "Pong（内蔵）",
-    "tagline": "ダイヤル二つ、本日は卓球日和"
+    "tagline": "ダイヤル二つ、本日は卓球日和",
+    "taglineNote": "左右のプレイヤーがそれぞれダイヤルでパドルの高さを調節する。"
   },
   "channel-f": {
     "article": "Fairchild Channel F",
@@ -123,7 +126,8 @@ window.hardwareDetails = {
     "memory": "画面用2 KB",
     "feature": "ひねる・押す操作ができるスティック",
     "games": "Hockey、Tennis",
-    "tagline": "選手交代？　いいえ、カセット交代！"
+    "tagline": "選手交代？　いいえ、カセット交代！",
+    "taglineNote": "プログラムを収めたROMカートリッジを差し替えると、別のゲームが起動する。"
   },
   "rca-studio-ii": {
     "article": "RCA Studio II",
@@ -131,7 +135,8 @@ window.hardwareDetails = {
     "memory": "512 B",
     "feature": "本体左右のテンキーで2人プレイ",
     "games": "Bowling、Freeway",
-    "tagline": "テンキーが二組。電卓なら一組で足りる"
+    "tagline": "テンキーが二組。電卓なら一組で足りる",
+    "taglineNote": "本体の左右に数字キーを一組ずつ備え、二人で操作できた。"
   },
   "color-tv-game-6": {
     "article": "Color TV-Game",
@@ -139,7 +144,8 @@ window.hardwareDetails = {
     "memory": "汎用RAMなし",
     "feature": "本体のダイヤルで6種類のゲームを操作",
     "games": "テニス、ホッケー",
-    "tagline": "テニス部の部室は、茶の間です"
+    "tagline": "テニス部の部室は、茶の間です",
+    "taglineNote": "本体のダイヤルを回して、テレビに映るテニスなどの球技を遊ぶ。"
   },
   "atari-2600": {
     "article": "Atari 2600",
@@ -147,7 +153,8 @@ window.hardwareDetails = {
     "memory": "128 B",
     "feature": "TIAチップでテレビの走査に合わせて描画",
     "games": "Adventure、Pitfall!",
-    "tagline": "レバー一本、ボタン一個。さて、何して遊ぶ？"
+    "tagline": "レバー一本、ボタン一個。さて、何して遊ぶ？",
+    "taglineNote": "標準ジョイスティックの入力は、方向レバーと赤いボタン一つ。"
   },
   "odyssey2": {
     "article": "Magnavox Odyssey 2",
@@ -155,7 +162,8 @@ window.hardwareDetails = {
     "memory": "CPU内64 B＋外部128 B",
     "feature": "薄膜式キーボードを内蔵",
     "games": "K.C. Munchkin!",
-    "tagline": "鍵盤ぎっしり、文字も打てる二代目"
+    "tagline": "鍵盤ぎっしり、文字も打てる二代目",
+    "taglineNote": "本体前面の薄膜式キーボードから文字や数字を入力できる。"
   },
   "cassette-vision": {
     "article": "Cassette Vision",
@@ -163,7 +171,8 @@ window.hardwareDetails = {
     "memory": "カセット側に搭載（作品別）",
     "feature": "本体側にレバーとダイヤルを装備",
     "games": "きこりの与作、バトルベーダー",
-    "tagline": "カセットを替えると、頭脳まで交代"
+    "tagline": "カセットを替えると、頭脳まで交代",
+    "taglineNote": "ゲームの処理を担うチップを、作品ごとにカセット側に搭載した。"
   },
   "intellivision": {
     "article": "Intellivision",
@@ -171,7 +180,8 @@ window.hardwareDetails = {
     "memory": "作業用16ビットRAM 352ワードほか",
     "feature": "16方向ディスクとテンキーを備える",
     "games": "Astrosmash、Utopia",
-    "tagline": "十六方向に気が回る、丸い親指係"
+    "tagline": "十六方向に気が回る、丸い親指係",
+    "taglineNote": "コントローラー下部の円盤は、親指の押し分けで16方向を認識する。"
   },
   "game-and-watch": {
     "article": "Game & Watch",
@@ -179,7 +189,8 @@ window.hardwareDetails = {
     "memory": "マイコン内蔵（機種別）",
     "feature": "液晶上の決まった絵柄を点灯",
     "games": "ボール、ドンキーコング",
-    "tagline": "時刻は正確、つい遊びすぎて遅刻"
+    "tagline": "時刻は正確、つい遊びすぎて遅刻",
+    "taglineNote": "液晶ゲームとデジタル時計を一台に収め、遊びと時刻表示を切り替えられる。"
   },
   "colecovision": {
     "article": "ColecoVision",
@@ -187,7 +198,8 @@ window.hardwareDetails = {
     "memory": "主RAM 1 KB、映像用16 KB",
     "feature": "テンキー付きコントローラー",
     "games": "Donkey Kong、Zaxxon",
-    "tagline": "ゴリラを連れて、ゲーセンからお引っ越し"
+    "tagline": "ゴリラを連れて、ゲーセンからお引っ越し",
+    "taglineNote": "業務用『ドンキーコング』を移植し、北米では本体にも同梱した。"
   },
   "vectrex": {
     "article": "Vectrex",
@@ -195,7 +207,8 @@ window.hardwareDetails = {
     "memory": "1 KB",
     "feature": "内蔵CRTに線を直接描く",
     "games": "Mine Storm、Star Castle",
-    "tagline": "線だけで魅せる、ブラウン管の一筆画家"
+    "tagline": "線だけで魅せる、ブラウン管の一筆画家",
+    "taglineNote": "内蔵ブラウン管の電子ビームで輪郭を直接なぞるベクター表示を採用。"
   },
   "famicom": {
     "article": "Family Computer",
@@ -203,7 +216,8 @@ window.hardwareDetails = {
     "memory": "主RAM 2 KB",
     "feature": "PPUが背景とスプライトを描画",
     "games": "スーパーマリオブラザーズ、ドンキーコング",
-    "tagline": "二コンのマイクで、弟も一言"
+    "tagline": "二コンのマイクで、弟も一言",
+    "taglineNote": "初期型のIIコントローラーには、声を入力できるマイクが付いている。"
   },
   "sg-1000": {
     "article": "SG-1000",
@@ -211,7 +225,8 @@ window.hardwareDetails = {
     "memory": "主RAM 1 KB、映像用16 KB",
     "feature": "カートリッジ交換式",
     "games": "サファリハンティング、ガールズガーデン",
-    "tagline": "ファミコンと誕生日がかぶったセガの長男"
+    "tagline": "ファミコンと誕生日がかぶったセガの長男",
+    "taglineNote": "国内発売は1983年7月15日。ファミコンと同じ日に店頭に並んだ。"
   },
   "atari-2800": {
     "article": "Atari 2800",
@@ -219,7 +234,8 @@ window.hardwareDetails = {
     "memory": "128 B",
     "feature": "スティックとパドルの機能を一体化",
     "games": "Space Invaders、Pac-Man",
-    "tagline": "回しても倒しても働く、二刀流のレバー"
+    "tagline": "回しても倒しても働く、二刀流のレバー",
+    "taglineNote": "スティックと回転式パドルの機能を一本の操作部にまとめた。"
   },
   "super-cassette-vision": {
     "article": "Super Cassette Vision",
@@ -227,7 +243,8 @@ window.hardwareDetails = {
     "memory": "映像用4 KB",
     "feature": "本体にコントローラーを収納",
     "games": "アストロウォーズ、ドラゴンボール ドラゴン大秘境",
-    "tagline": "遊んだあとは、コントローラーも帰宅"
+    "tagline": "遊んだあとは、コントローラーも帰宅",
+    "taglineNote": "左右のコントローラーは、本体のふたの中に収納できる。"
   },
   "mark-iii": {
     "article": "Master System",
@@ -235,7 +252,8 @@ window.hardwareDetails = {
     "memory": "主RAM 8 KB、映像用16 KB",
     "feature": "マイカードとカートリッジに対応（国内マークIII）",
     "games": "ファンタシースター、アレックスキッドのミラクルワールド",
-    "tagline": "名刺サイズのカードにも、冒険が一枚"
+    "tagline": "名刺サイズのカードにも、冒険が一枚",
+    "taglineNote": "カートリッジに加え、薄いカード型ソフト「セガ・マイカード」に対応。"
   },
   "fds": {
     "article": "Famicom Disk System",
@@ -243,7 +261,8 @@ window.hardwareDetails = {
     "memory": "アダプタに主RAM 32 KB、画像用8 KB",
     "feature": "書き換え可能なディスクカード",
     "games": "ゼルダの伝説、メトロイド",
-    "tagline": "勇者よ、まずはB面にしてください"
+    "tagline": "勇者よ、まずはB面にしてください",
+    "taglineNote": "両面のディスクカードを使う作品では、指示に合わせて裏返して読み込ませる。"
   },
   "atari-7800": {
     "article": "Atari 7800",
@@ -251,7 +270,8 @@ window.hardwareDetails = {
     "memory": "4 KB",
     "feature": "MARIAチップによる描画",
     "games": "Food Fight、Ballblazer",
-    "tagline": "昔のカセットまで面倒を見る三代目"
+    "tagline": "昔のカセットまで面倒を見る三代目",
+    "taglineNote": "旧機種Atari 2600のカートリッジにも対応する。"
   },
   "pc-engine": {
     "article": "TurboGrafx-16",
@@ -259,7 +279,8 @@ window.hardwareDetails = {
     "memory": "主RAM 8 KB、映像用64 KB",
     "feature": "薄型のHuカードを採用",
     "games": "THE 功夫、PC原人",
-    "tagline": "名刺入れに収まりそうな、大冒険"
+    "tagline": "名刺入れに収まりそうな、大冒険",
+    "taglineNote": "ゲームを収録したHuカードは、財布にも入りそうな薄いカード型。"
   },
   "pc-engine-cd": {
     "article": "TurboGrafx-CD",
@@ -267,7 +288,8 @@ window.hardwareDetails = {
     "memory": "初代CD-ROM²の追加RAM 64 KB、ADPCM用64 KB",
     "feature": "CD音源と音声再生",
     "games": "イースI・II、天外魔境 ZIRIA",
-    "tagline": "勇者がしゃべった。テレビの前で聞き直す"
+    "tagline": "勇者がしゃべった。テレビの前で聞き直す",
+    "taglineNote": "CD-ROMの容量と音声再生機能を生かし、せりふを音声で収録できた。"
   },
   "megadrive": {
     "article": "Sega Genesis",
@@ -275,7 +297,8 @@ window.hardwareDetails = {
     "memory": "主RAM 64 KB、映像用64 KB",
     "feature": "YM2612によるFM音源",
     "games": "ソニック・ザ・ヘッジホッグ、ベア・ナックル",
-    "tagline": "青いハリネズミにつき、スピード注意"
+    "tagline": "青いハリネズミにつき、スピード注意",
+    "taglineNote": "『ソニック・ザ・ヘッジホッグ』では、背景が高速で流れる中を駆け抜ける。"
   },
   "game-boy": {
     "article": "Game Boy",
@@ -283,7 +306,8 @@ window.hardwareDetails = {
     "memory": "作業用8 KB、映像用8 KB",
     "feature": "160×144ドット・4階調の液晶",
     "games": "テトリス、ポケットモンスター 赤・緑",
-    "tagline": "落ちものパズルで、帰り道が短くなる"
+    "tagline": "落ちものパズルで、帰り道が短くなる",
+    "taglineNote": "カートリッジ式の携帯機で、落ちてくるブロックを積む『テトリス』をどこでも遊べた。"
   },
   "lynx": {
     "article": "Atari Lynx",
@@ -291,7 +315,8 @@ window.hardwareDetails = {
     "memory": "64 KB",
     "feature": "左右を反転して持てるカラー携帯機",
     "games": "California Games、Blue Lightning",
-    "tagline": "左利き？　じゃあ本体ごとひっくり返そう"
+    "tagline": "左利き？　じゃあ本体ごとひっくり返そう",
+    "taglineNote": "本体を上下逆さに持ち、画面の向きを切り替えて左右の操作を入れ替えられる。"
   },
   "game-gear": {
     "article": "Game Gear",
@@ -299,7 +324,8 @@ window.hardwareDetails = {
     "memory": "主RAM 8 KB、映像用16 KB",
     "feature": "バックライト付きカラー液晶",
     "games": "コラムス、ソニック＆テイルス",
-    "tagline": "夜道も照らしそうな、電池六本の輝き"
+    "tagline": "夜道も照らしそうな、電池六本の輝き",
+    "taglineNote": "バックライト付きのカラー液晶を搭載し、持ち歩くときは単3電池を6本使う。"
   },
   "super-famicom": {
     "article": "Super Nintendo Entertainment System",
@@ -307,7 +333,8 @@ window.hardwareDetails = {
     "memory": "作業用128 KB、映像用64 KB",
     "feature": "モード7で背景を回転・拡大縮小",
     "games": "スーパーマリオワールド、F-ZERO",
-    "tagline": "ハンドルを切れば、コースのほうが回る"
+    "tagline": "ハンドルを切れば、コースのほうが回る",
+    "taglineNote": "モード7は背景を回転・拡大縮小でき、『F-ZERO』のコース描画にも使われた。"
   },
   "neo-geo": {
     "article": "Neo Geo (system)",
@@ -315,7 +342,8 @@ window.hardwareDetails = {
     "memory": "主RAM 64 KB",
     "feature": "業務用MVSと同系統の基板構成",
     "games": "餓狼伝説、メタルスラッグ",
-    "tagline": "ゲーセンを丸ごと連れてきた御曹司"
+    "tagline": "ゲーセンを丸ごと連れてきた御曹司",
+    "taglineNote": "業務用MVSと同系統の設計で、アーケードの対戦ゲームを家庭でも楽しめた。"
   },
   "pc-engine-gt": {
     "article": "TurboExpress",
@@ -323,7 +351,8 @@ window.hardwareDetails = {
     "memory": "主RAM 8 KB、映像用64 KB",
     "feature": "PCエンジンのHuカードを携帯して遊べる",
     "games": "PC原人、ボンバーマン",
-    "tagline": "Huカードはそのまま、テレビはお留守番"
+    "tagline": "Huカードはそのまま、テレビはお留守番",
+    "taglineNote": "据置型PCエンジンと同じHuカードを差し、内蔵カラー液晶で遊べる。"
   },
   "mega-cd": {
     "article": "Sega CD",
@@ -331,7 +360,8 @@ window.hardwareDetails = {
     "memory": "プログラム用512 KB、ワードRAM 256 KB",
     "feature": "画像の回転・拡大縮小用回路を追加",
     "games": "ソニック・ザ・ヘッジホッグCD、シルフィード",
-    "tagline": "メガドラに音楽室を増築しました"
+    "tagline": "メガドラに音楽室を増築しました",
+    "taglineNote": "メガドライブにつなぐ拡張機器で、作品にCD音源を使えるようになった。"
   },
   "3do": {
     "article": "3DO Interactive Multiplayer",
@@ -339,7 +369,8 @@ window.hardwareDetails = {
     "memory": "主RAM 2 MB、映像用1 MB",
     "feature": "CD-ROMと専用画像処理チップ",
     "games": "Road Rash、The Need for Speed",
-    "tagline": "同じ3DO、メーカーが違えば顔も違う"
+    "tagline": "同じ3DO、メーカーが違えば顔も違う",
+    "taglineNote": "共通の3DO規格をもとに、松下電器や三洋電機などが異なる筐体を製造した。"
   },
   "jaguar": {
     "article": "Atari Jaguar",
@@ -347,7 +378,8 @@ window.hardwareDetails = {
     "memory": "2 MB",
     "feature": "専用チップが画像・音声を分担",
     "games": "Tempest 2000、Alien vs Predator",
-    "tagline": "ジャガーの足元、ボタンがいっぱい"
+    "tagline": "ジャガーの足元、ボタンがいっぱい",
+    "taglineNote": "コントローラーの方向キーとアクションボタンの下に、12個のキーが並ぶ。"
   },
   "playdia": {
     "article": "Playdia",
@@ -355,7 +387,8 @@ window.hardwareDetails = {
     "memory": "構成別の容量は未確認",
     "feature": "赤外線コントローラーで映像の展開を選ぶ",
     "games": "ドラゴンボールZ 真サイヤ人絶滅計画 地球編",
-    "tagline": "リモコン片手に、アニメの監督席へ"
+    "tagline": "リモコン片手に、アニメの監督席へ",
+    "taglineNote": "赤外線リモコンのボタンで、再生中のアニメの展開を選べる。"
   },
   "saturn": {
     "article": "Sega Saturn",
@@ -363,7 +396,8 @@ window.hardwareDetails = {
     "memory": "主RAM 2 MB",
     "feature": "VDP1・VDP2が図形と背景を分担",
     "games": "バーチャファイター2、NiGHTS",
-    "tagline": "土星の下で、SH-2が二人三脚"
+    "tagline": "土星の下で、SH-2が二人三脚",
+    "taglineNote": "メインCPUに日立SH-2を2基搭載。処理を分担できる設計だった。"
   },
   "32x": {
     "article": "32X",
@@ -371,7 +405,8 @@ window.hardwareDetails = {
     "memory": "主RAM 256 KB、画像用256 KB",
     "feature": "本体と拡張機の映像を合成",
     "games": "バーチャレーシング デラックス、スター・ウォーズ アーケード",
-    "tagline": "メガドラの頭に、32ビットの重ね着"
+    "tagline": "メガドラの頭に、32ビットの重ね着",
+    "taglineNote": "メガドライブのカートリッジ端子に差し込み、32ビットCPUを2基追加する。"
   },
   "playstation": {
     "article": "PlayStation (console)",
@@ -379,7 +414,8 @@ window.hardwareDetails = {
     "memory": "主RAM 2 MB、映像用1 MB",
     "feature": "GTEが3D座標演算を支援",
     "games": "リッジレーサー、ファイナルファンタジーVII",
-    "tagline": "丸、バツ、三角、四角。指が覚えた新しい言葉"
+    "tagline": "丸、バツ、三角、四角。指が覚えた新しい言葉",
+    "taglineNote": "右手の四つのボタンを、それぞれ○・×・△・□の記号で区別した。"
   },
   "virtual-boy": {
     "article": "Virtual Boy",
@@ -387,7 +423,8 @@ window.hardwareDetails = {
     "memory": "作業用64 KB",
     "feature": "左右別々の赤色LED表示で立体視",
     "games": "マリオズテニス、バーチャルボーイワリオランド",
-    "tagline": "早すぎた立体派、赤一色の個展"
+    "tagline": "早すぎた立体派、赤一色の個展",
+    "taglineNote": "左右の目に別々の赤いLED映像を見せ、奥行きを生み出す。"
   },
   "pippin": {
     "article": "Apple Pippin",
@@ -395,7 +432,8 @@ window.hardwareDetails = {
     "memory": "標準6 MB（映像と共用）",
     "feature": "CD-ROMから起動するMacintosh系の設計",
     "games": "Gundam Virtual Modeler",
-    "tagline": "ゲーム機の顔をした、リンゴの親戚"
+    "tagline": "ゲーム機の顔をした、リンゴの親戚",
+    "taglineNote": "AppleのMacintosh技術をもとに、バンダイが製品化した。"
   },
   "nintendo64": {
     "article": "Nintendo 64",
@@ -403,7 +441,8 @@ window.hardwareDetails = {
     "memory": "標準4 MB、増設時8 MB",
     "feature": "アナログの3Dスティックを搭載",
     "games": "スーパーマリオ64、ゼルダの伝説 時のオカリナ",
-    "tagline": "三つ又の持ち手に、手は二本"
+    "tagline": "三つ又の持ち手に、手は二本",
+    "taglineNote": "三つのグリップのどれを握るかで、十字キーと3Dスティックを使い分ける。"
   },
   "gbc": {
     "article": "Game Boy Color",
@@ -411,7 +450,8 @@ window.hardwareDetails = {
     "memory": "作業用32 KB、映像用16 KB",
     "feature": "カラー表示と初代ゲームボーイ互換",
     "games": "ポケットモンスター クリスタルバージョン",
-    "tagline": "あの日のポケモン、今日はカラーでご対面"
+    "tagline": "あの日のポケモン、今日はカラーでご対面",
+    "taglineNote": "カラー液晶を採用し、初代ゲームボーイ用の対応ソフトにも配色を加えられる。"
   },
   "neo-geo-pocket": {
     "article": "Neo Geo Pocket",
@@ -419,7 +459,8 @@ window.hardwareDetails = {
     "memory": "主RAM 12 KB",
     "feature": "モノクロ8階調液晶",
     "games": "キング・オブ・ファイターズR-1",
-    "tagline": "親指にだけ聞こえる、カチカチのゲーセン"
+    "tagline": "親指にだけ聞こえる、カチカチのゲーセン",
+    "taglineNote": "親指で倒す小さな方向スティックには、カチッとしたクリック感がある。"
   },
   "dreamcast": {
     "article": "Dreamcast",
@@ -427,7 +468,8 @@ window.hardwareDetails = {
     "memory": "主RAM 16 MB、映像用8 MB",
     "feature": "GD-ROMと液晶付きビジュアルメモリ",
     "games": "ソニックアドベンチャー、シェンムー",
-    "tagline": "メモリーカードのくせに、ひとりで遊べる"
+    "tagline": "メモリーカードのくせに、ひとりで遊べる",
+    "taglineNote": "液晶と操作ボタンを備えたビジュアルメモリは、外してミニゲームを遊べる。"
   },
   "wonderswan": {
     "article": "WonderSwan",
@@ -435,7 +477,8 @@ window.hardwareDetails = {
     "memory": "16 KB",
     "feature": "縦持ち・横持ち両方に対応",
     "games": "グンペイ、チョコボの不思議なダンジョン for ワンダースワン",
-    "tagline": "縦でも横でも、白鳥はご機嫌"
+    "tagline": "縦でも横でも、白鳥はご機嫌",
+    "taglineNote": "二組の方向ボタンを備え、ソフトに応じて本体を縦にも横にも持てる。"
   },
   "neo-geo-pocket-color": {
     "article": "Neo Geo Pocket Color",
@@ -443,7 +486,8 @@ window.hardwareDetails = {
     "memory": "主RAM 12 KB",
     "feature": "160×152ドットのカラー液晶",
     "games": "SNK VS. CAPCOM 激突カードファイターズ",
-    "tagline": "小さなリングに、SNKとカプコンが同席"
+    "tagline": "小さなリングに、SNKとカプコンが同席",
+    "taglineNote": "『激突カードファイターズ』には、SNKとカプコン両社のキャラクターが登場する。"
   },
   "ps2": {
     "article": "PlayStation 2",
@@ -451,7 +495,8 @@ window.hardwareDetails = {
     "memory": "主RAM 32 MB、描画用4 MB",
     "feature": "DVD-ROMとGraphics Synthesizerを採用",
     "games": "ファイナルファンタジーX、ICO",
-    "tagline": "昼は冒険、夜は家族のDVD係"
+    "tagline": "昼は冒険、夜は家族のDVD係",
+    "taglineNote": "DVDドライブを搭載し、ゲームのほかに市販のDVDビデオも再生できる。"
   },
   "wonderswan-color": {
     "article": "WonderSwan Color",
@@ -459,7 +504,8 @@ window.hardwareDetails = {
     "memory": "64 KB",
     "feature": "4096色から最大241色を同時表示",
     "games": "ファイナルファンタジー、ロマンシング サ・ガ",
-    "tagline": "着せ替え上手な白鳥、今度は総天然色"
+    "tagline": "着せ替え上手な白鳥、今度は総天然色",
+    "taglineNote": "初代のモノクロ液晶から、4096色中最大241色を同時表示するカラー液晶へ。"
   },
   "gba": {
     "article": "Game Boy Advance",
@@ -467,7 +513,8 @@ window.hardwareDetails = {
     "memory": "作業用256 KB＋内蔵32 KB",
     "feature": "240×160ドットの液晶とL・Rボタン",
     "games": "黄金の太陽 開かれし封印、メトロイド フュージョン",
-    "tagline": "横に広がる冒険、肩にはLとR"
+    "tagline": "横に広がる冒険、肩にはLとR",
+    "taglineNote": "横長の液晶を左右から挟んで持ち、人差し指で本体上部のL・Rを押せる。"
   },
   "gamecube": {
     "article": "GameCube",
@@ -475,7 +522,8 @@ window.hardwareDetails = {
     "memory": "主メモリ24 MB、補助16 MB",
     "feature": "8 cmの専用光ディスク",
     "games": "大乱闘スマッシュブラザーズDX、ピクミン",
-    "tagline": "取っ手はあるけど、お弁当は入ってません"
+    "tagline": "取っ手はあるけど、お弁当は入ってません",
+    "taglineNote": "ほぼ立方体の本体は、背面の取っ手を握って持ち運べる。"
   },
   "xbox": {
     "article": "Xbox (console)",
@@ -483,7 +531,8 @@ window.hardwareDetails = {
     "memory": "64 MB（映像と共用）",
     "feature": "ハードディスクとLAN端子を標準搭載",
     "games": "Halo、Project Gotham Racing",
-    "tagline": "黒い大箱、ハードディスクも同居中"
+    "tagline": "黒い大箱、ハードディスクも同居中",
+    "taglineNote": "大ぶりな初代筐体に、セーブデータなどを保存するハードディスクを内蔵した。"
   },
   "gba-sp": {
     "article": "Game Boy Advance SP",
@@ -491,7 +540,8 @@ window.hardwareDetails = {
     "memory": "作業用256 KB＋内蔵32 KB",
     "feature": "折りたたみ式。初期型はフロントライト付き",
     "games": "ポケットモンスター ファイアレッド・リーフグリーン",
-    "tagline": "パタンと閉じて、冒険にしおりを"
+    "tagline": "パタンと閉じて、冒険にしおりを",
+    "taglineNote": "画面を内側に折りたたみ、液晶を保護して持ち運べる。"
   },
   "nintendo-ds": {
     "article": "Nintendo DS",
@@ -499,7 +549,8 @@ window.hardwareDetails = {
     "memory": "主RAM 4 MB",
     "feature": "上下2画面と下画面のタッチ操作",
     "games": "nintendogs、おいでよ どうぶつの森",
-    "tagline": "画面が二枚。下の子は、つつくと喜ぶ"
+    "tagline": "画面が二枚。下の子は、つつくと喜ぶ",
+    "taglineNote": "上下の液晶のうち、下の画面はタッチペンで直接操作できる。"
   },
   "psp": {
     "article": "PlayStation Portable",
@@ -507,7 +558,8 @@ window.hardwareDetails = {
     "memory": "初期型32 MB、PSP-2000以降64 MB",
     "feature": "UMD光ディスクを採用（PSP goを除く）",
     "games": "モンスターハンターポータブル 2nd G",
-    "tagline": "小さな円盤を連れて、ひと狩りいこう"
+    "tagline": "小さな円盤を連れて、ひと狩りいこう",
+    "taglineNote": "携帯機用の小型光ディスクUMDを採用。『モンスターハンターポータブル』もこの形式。"
   },
   "xbox360": {
     "article": "Xbox 360",
@@ -515,7 +567,8 @@ window.hardwareDetails = {
     "memory": "512 MB（映像と共用）",
     "feature": "GPUに10 MBのeDRAMを併設",
     "games": "Halo 3、Gears of War",
-    "tagline": "光る輪を囲んで、今夜もオンライン集合"
+    "tagline": "光る輪を囲んで、今夜もオンライン集合",
+    "taglineNote": "初期型の電源ボタンを囲むリングは、接続したコントローラーの番号を光で示す。"
   },
   "ps3": {
     "article": "PlayStation 3",
@@ -523,7 +576,8 @@ window.hardwareDetails = {
     "memory": "主RAM 256 MB、映像用256 MB",
     "feature": "Blu-ray DiscとRSXを搭載",
     "games": "リトルビッグプラネット、グランツーリスモ5",
-    "tagline": "ディスクは青く、頭脳はCell"
+    "tagline": "ディスクは青く、頭脳はCell",
+    "taglineNote": "青紫色レーザーで読むBlu-ray Discと、Cellプロセッサーを採用した。"
   },
   "wii": {
     "article": "Wii",
@@ -531,7 +585,8 @@ window.hardwareDetails = {
     "memory": "内蔵24 MB＋外部64 MB",
     "feature": "Wiiリモコンで動きと指し示す位置を検出",
     "games": "Wii Sports、スーパーマリオギャラクシー",
-    "tagline": "茶の間でボウリング。テレビの前を空けて！"
+    "tagline": "茶の間でボウリング。テレビの前を空けて！",
+    "taglineNote": "Wiiリモコンを振る動作が、『Wii Sports』ではボウリングの投球になる。"
   },
   "3ds": {
     "article": "Nintendo 3DS",
@@ -539,7 +594,8 @@ window.hardwareDetails = {
     "memory": "初代128 MB",
     "feature": "上画面で裸眼立体視",
     "games": "スーパーマリオ 3Dランド、とびだせ どうぶつの森",
-    "tagline": "メガネいらずの奥行き、加減は親指で"
+    "tagline": "メガネいらずの奥行き、加減は親指で",
+    "taglineNote": "上画面は裸眼立体視に対応し、脇のスライダーで立体感を調節できる。"
   },
   "vita": {
     "article": "PlayStation Vita",
@@ -547,7 +603,8 @@ window.hardwareDetails = {
     "memory": "主RAM 512 MB、映像用128 MB",
     "feature": "背面タッチパッドと左右のアナログスティック",
     "games": "GRAVITY DAZE、ペルソナ4 ザ・ゴールデン",
-    "tagline": "背中をなでると反応するゲーム機"
+    "tagline": "背中をなでると反応するゲーム機",
+    "taglineNote": "画面の裏側にもタッチパッドがあり、背面を指でなぞって操作できる。"
   },
   "wii-u": {
     "article": "Wii U",
@@ -555,7 +612,8 @@ window.hardwareDetails = {
     "memory": "2 GB",
     "feature": "画面付きGamePadに無線で映像を転送",
     "games": "スプラトゥーン、マリオカート8",
-    "tagline": "テレビはどうぞ。続きは手元で"
+    "tagline": "テレビはどうぞ。続きは手元で",
+    "taglineNote": "対応ソフトは、テレビを使わず画面付きのWii U GamePadだけで遊べる。"
   },
   "ps4": {
     "article": "PlayStation 4",
@@ -563,7 +621,8 @@ window.hardwareDetails = {
     "memory": "GDDR5 8 GB（初期型）",
     "feature": "タッチパッド付きのDUALSHOCK 4",
     "games": "Bloodborne、Horizon Zero Dawn",
-    "tagline": "名場面が撮れたら、左手でSHARE"
+    "tagline": "名場面が撮れたら、左手でSHARE",
+    "taglineNote": "コントローラー左側のSHAREボタンから、スクリーンショットや動画を共有できる。"
   },
   "xbox-one": {
     "article": "Xbox One",
@@ -571,7 +630,8 @@ window.hardwareDetails = {
     "memory": "初期型DDR3 8 GB、ESRAM 32 MB",
     "feature": "Blu-rayドライブとHDMI入力",
     "games": "Forza Motorsport 5、Sunset Overdrive",
-    "tagline": "テレビも通す、リビングの世話焼き"
+    "tagline": "テレビも通す、リビングの世話焼き",
+    "taglineNote": "HDMI入力にテレビのセットトップボックスなどをつなぎ、映像を取り込める。"
   },
   "switch": {
     "article": "Nintendo Switch",
@@ -579,7 +639,8 @@ window.hardwareDetails = {
     "memory": "4 GB",
     "feature": "着脱式Joy-Conとテレビ出力用ドック",
     "games": "ゼルダの伝説 ブレス オブ ザ ワイルド、スーパーマリオ オデッセイ",
-    "tagline": "テレビを抜け出す、冒険の脱走名人"
+    "tagline": "テレビを抜け出す、冒険の脱走名人",
+    "taglineNote": "ドックから本体を持ち上げると、テレビに映っていたゲームが手元の画面に移る。"
   },
   "switch-lite": {
     "article": "Nintendo Switch Lite",
@@ -587,7 +648,8 @@ window.hardwareDetails = {
     "memory": "4 GB",
     "feature": "操作部を一体化した携帯専用機",
     "games": "あつまれ どうぶつの森、ポケットモンスター ソード・シールド",
-    "tagline": "旅支度は万全、テレビの出番はお休み"
+    "tagline": "旅支度は万全、テレビの出番はお休み",
+    "taglineNote": "操作部と本体が一体の携帯専用機で、テレビ出力機能は省かれている。"
   },
   "xbox-series": {
     "article": "Xbox Series X and Series S",
@@ -595,7 +657,8 @@ window.hardwareDetails = {
     "memory": "Series Xは16 GB、Series Sは10 GB",
     "feature": "両機ともNVMe SSDを内蔵",
     "games": "Forza Horizon 5、Halo Infinite",
-    "tagline": "兄弟そろって俊足、靴箱サイズは別々"
+    "tagline": "兄弟そろって俊足、靴箱サイズは別々",
+    "taglineNote": "両機とも高速SSDを搭載し、Series Sの筐体はSeries Xより小さい。"
   },
   "ps5": {
     "article": "PlayStation 5",
@@ -603,7 +666,8 @@ window.hardwareDetails = {
     "memory": "GDDR6 16 GB（初期型）",
     "feature": "専用SSDとDualSenseのアダプティブトリガー",
     "games": "Astro’s Playroom、Demon’s Souls",
-    "tagline": "雨粒ひとつ、手のひら宛てにお届け"
+    "tagline": "雨粒ひとつ、手のひら宛てにお届け",
+    "taglineNote": "DualSenseの触覚フィードバックは、対応作品で雨粒など細かな振動も伝える。"
   },
   "switch-oled": {
     "article": "Nintendo Switch OLED",
@@ -611,7 +675,8 @@ window.hardwareDetails = {
     "memory": "4 GB",
     "feature": "7インチ有機EL画面と幅広いスタンド",
     "games": "メトロイド ドレッド、スプラトゥーン3",
-    "tagline": "黒が自慢の七インチ、立ち姿もどっしり"
+    "tagline": "黒が自慢の七インチ、立ち姿もどっしり",
+    "taglineNote": "黒い部分は画素自体が消灯する7インチ有機EL画面と、幅広のスタンドを備える。"
   },
   "switch2": {
     "article": "Nintendo Switch 2",
@@ -619,6 +684,7 @@ window.hardwareDetails = {
     "memory": "12 GB",
     "feature": "7.9インチ・1920×1080の液晶、磁力で装着するJoy-Con 2",
     "games": "マリオカート ワールド、ドンキーコング バナンザ",
-    "tagline": "カチッと相棒、横に寝かせばマウス役"
+    "tagline": "カチッと相棒、横に寝かせばマウス役",
+    "taglineNote": "磁石で着脱するJoy-Con 2は、対応ソフトで側面を机に当ててマウスとして使える。"
   }
 };

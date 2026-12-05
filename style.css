@@ -16,3 +16,71 @@ dialog{background:var(--card);color:var(--ink);border:2px solid var(--ink);borde
 .hardware dd { margin: .15rem 0 .6rem; }
 
 .card .tagline { margin: .25rem 0 .6rem; font-weight: 600; line-height: 1.5; color: #674429; }
+
+/* Arcade cabinet palette and controls */
+:root {
+  --paper: #f3f0ff;
+  --card: #fff;
+  --ink: #271c56;
+  --muted: #554f6c;
+  --red: #90346d;
+  --blue: #2455a4;
+  --line: #a9a3c8;
+  --mint: #83f4d1;
+  --yellow: #ffdf68;
+  --display: "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+}
+body { background: radial-gradient(#d9d3ee 1px, transparent 1.2px) 0 0 / 12px 12px, var(--paper); font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", system-ui, sans-serif; }
+.mast, footer { background: var(--ink); color: white; }
+.mast a, footer a { color: white; }
+.brand span { color: var(--mint); }
+.hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  margin: 24px 0 18px; padding: clamp(22px, 4vw, 55px);
+  border: 3px solid var(--ink); border-radius: 24px 24px 8px 24px;
+  background: radial-gradient(circle at 85% 15%, #7945ce, transparent 45%), #43328c;
+  color: white; box-shadow: 0 5px var(--ink);
+}
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .3; background: radial-gradient(circle, #c1b1fa 1px, transparent 1.5px) 0 0 / 14px 14px; }
+h1, h2, h3, .tagline, .brand { font-family: var(--display); }
+h1 { font-size: clamp(36px, 6.5vw, 85px); letter-spacing: -.06em; text-shadow: 3px 4px #271c56; }
+.hero p { border: 0; font: 700 clamp(14px, 1.6vw, 20px)/1.6 var(--display); color: #eeeaff; margin-top: 12px; }
+.era { display: grid; justify-items: center; gap: 9px; background: none; color: var(--mint); font: 800 clamp(18px, 2vw, 28px)/1.1 var(--mono); letter-spacing: .04em; }
+.era span { background: transparent; }
+.gamepad { position: relative; width: 144px; height: 74px; transform: rotate(-9deg); background: #ebe8ff; border: 4px solid #231849; border-radius: 26px 26px 34px 34px; box-shadow: 0 6px #a58fdd, 0 10px #271c56; margin: 0 0 8px; }
+.gamepad i, .gamepad i::after { position: absolute; background: #372862; border-radius: 2px; }
+.gamepad i { top: 29px; left: 16px; width: 31px; height: 11px; }
+.gamepad i::after { content: ""; inset: 0; transform: rotate(90deg); }
+.gamepad b { position: absolute; right: 16px; top: 17px; background: #f584b0; border: 2px solid #271c56; border-radius: 50%; width: 17px; height: 17px; box-shadow: -15px 13px 0 -2px var(--yellow), -15px 13px #271c56; }
+.controls, .policy { background: #fff; border: 2px solid var(--ink); border-radius: 18px; padding: clamp(15px, 2vw, 24px); box-shadow: 3px 4px var(--ink); margin-bottom: 24px; }
+.search, .selector select, .segments span { background: #f5f3ff; border-color: #867caf; }
+.segments input:checked + span, .decades button[aria-pressed=true] { background: var(--ink); color: white; border-color: var(--ink); }
+.decades { border-bottom: 1px dashed var(--line); }
+.decades button { color: var(--ink); background: #f4f0ff; border: 1px solid #bdb5d8; border-radius: 20px; padding-inline: 10px; text-decoration: none; }
+.decades button:hover { color: var(--ink); background: var(--mint); }
+.summary { padding-bottom: 0; }
+.year::before { border-color: #ad9dd8; border-left-style: dashed; }
+.year::after { background: var(--yellow); border-color: var(--ink); border-radius: 2px; }
+.year h2 { color: #50378a; font-style: italic; }
+.card { border: 2px solid var(--ink); border-radius: 16px 16px 6px 16px; padding: 17px; gap: 7px; box-shadow: 3px 4px #b9acd8; }
+.card:hover, .card:focus-within { border-color: #57329b; box-shadow: 3px 4px #825cc0; }
+.chip { border: 0; border-radius: 12px; background: #e7ddff; color: #483077; padding: 2px 10px; }
+.chip.P, .chip.B { background: #cff8ed; color: #195747; }
+.chip.T, .chip.X { background: #ffebae; color: #694700; }
+.card .tagline { color: #64338a; font-size: 1.02rem; font-weight: 850; margin: 5px 0 0; }
+.tagline-note { color: var(--muted); font-size: .9rem; line-height: 1.65; margin-bottom: 8px; }
+.card-line { border-top: 1px dashed var(--line); padding-top: 10px; }
+.open, .close { background: var(--yellow); color: var(--ink); border: 2px solid var(--ink); border-radius: 9px; box-shadow: 2px 3px var(--ink); }
+.open { padding-inline: 16px; }
+.open:hover, .close:hover { background: var(--mint); color: var(--ink); }
+dialog { border-radius: 20px; border: 3px solid var(--ink); box-shadow: 6px 7px #735a9e; }
+dialog::backdrop { background: #191131bb; }
+.sheet h3 { border-left: 5px solid #8b62c9; padding-left: 8px; }
+.detail-dates .date-line { background: #f4f1ff; border-radius: 8px; }
+@media (max-width: 570px) {
+  .hero { grid-template-columns: 1fr; gap: 15px; }
+  .era { display: flex; align-items: center; gap: 15px; font-size: 18px; }
+  .gamepad { zoom: .55; margin: 0; }
+  .year h2 { font-size: 30px; }
+  .decades { flex-wrap: wrap; }
+}
