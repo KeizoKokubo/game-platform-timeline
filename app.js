@@ -48,7 +48,13 @@ function hardwareSection(p) {
    ['ハードウェアの特徴', details.feature], [p.proto ? '試作時の遊び' : '代表的なゲーム', details.games]];
  return [create('p', {}, link), create('h3', {}, '主な仕様とゲーム'),
    create('dl', {class:'hardware'}, ...fields.flatMap(([label, value]) =>
-     [create('dt', {}, label), create('dd', {}, value)]))];
+     [create('dt', {}, label), create('dd', {}, value)])), specNote(p)];
+}
+function specNote(p) {
+ const list = (window.specSources || {})[p.id];
+ if (!list) return create('p', {class:'spec-source'}, '仕様の出典：英語版Wikipedia（一次資料は確認中）');
+ return create('p', {class:'spec-source'}, '仕様の出典：', ...list.flatMap(([name, href], i) =>
+   [i ? '／' : '', create('a', {href, target:'_blank', rel:'noopener noreferrer'}, name)]));
 }
 function show(p,button,update=true){
  opener=button||opener;
@@ -80,7 +86,8 @@ function storyButton(item, game) {
    create('strong', {}, item.title), create('span', {'aria-hidden':'true'}, '›'));
  button.addEventListener('click', () => {
    opener = button;
-   const link = create('a', {href:item.source, target:'_blank', rel:'noopener noreferrer'}, '参考資料を読む');
+   const link = create('p', {class:'spec-source'}, '参考資料：',
+     create('a', {href:item.source, target:'_blank', rel:'noopener noreferrer'}, item.sourceLabel || '資料を読む'));
    $('#detail-body').replaceChildren(create('span',{class:'chip'},label),
      create('h2',{id:'detail-title'},item.title), create('p',{class:'maker'},dateText(item.date) + ' · ' + item.context),
      create('p',{class:'story-body'},item.body), link);
