@@ -1,5 +1,6 @@
 // id | 国内名（または原名） | 海外別名 | メーカー | 分類 | 国内初販 | 米国初販 | 開発年 | 概要 | 参考資料キー
 // 分類: H=据置、P=携帯、B=両用、X=拡張、T=試作。日付は確認できる精度で記す。
+// 発売日の「-」は資料で未発売を確認済み（画面では「未発売」）。空欄は正式な発売を特定できていない（画面では「掲載なし」）。
 window.sources = {
  brown:['Smithsonian｜Brown Box（所蔵資料）','https://www.si.edu/object/brown-box-1967-68%3Anmah_1301997'],
  odyssey:['Smithsonian｜Magnavox Odyssey（所蔵資料）','https://www.si.edu/object/magnavox-odyssey-video-game-unit-1972%3Anmah_1302004'],
@@ -21,29 +22,41 @@ window.sources = {
  pippin_jp:['Apple Directions｜日本での展開予定（1995年11月・保存版）','https://www.savagetaylor.com/wp-content/uploads/documents/Apple_Directions/Apple_Directions_1995/Apple_Directions_11-95.pdf#page=26'],
  real:['Virginia Computer Museum｜Panasonic 3DO FZ-1（所蔵機）','https://www.vacomputermuseum.org/collections/hardware/panasonic-3do/'],
  switch2:['Nintendo｜Switch 2発売発表','https://www.nintendo.com/us/whatsnew/nintendo-switch-2-launches-june-5-bringing-new-forms-of-game-communication-to-life/'],
+ wp_pong:['Wikipedia（英語）｜Pong（家庭用版はSears専売）','https://en.wikipedia.org/wiki/Pong'],
+ wp_colortv:['Wikipedia（英語）｜Color TV-Game（日本のみで発売）','https://en.wikipedia.org/wiki/Color_TV-Game'],
+ wp_cv:['Wikipedia（英語）｜Cassette Vision（日本のみで発売）','https://en.wikipedia.org/wiki/Cassette_Vision'],
+ wp_intv_ja:['Wikipedia（日本語）｜インテレビジョン（バンダイ版の国内発売）','https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AC%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3'],
+ wp_coleco:['Wikipedia（英語）｜ColecoVision（発売地域）','https://en.wikipedia.org/wiki/ColecoVision'],
+ wp_sg1000:['Wikipedia（英語）｜SG-1000（米国では未発売）','https://en.wikipedia.org/wiki/SG-1000'],
+ wp_scv:['Wikipedia（英語）｜Super Cassette Vision（発売地域）','https://en.wikipedia.org/wiki/Super_Cassette_Vision'],
+ wp_fds:['Wikipedia（英語）｜Family Computer Disk System（米国発売の中止）','https://en.wikipedia.org/wiki/Family_Computer_Disk_System'],
+ wp_7800:['Wikipedia（英語）｜Atari 7800（発売地域）','https://en.wikipedia.org/wiki/Atari_7800'],
+ wp_playdia:['Wikipedia（英語）｜Playdia（日本のみで発売）','https://en.wikipedia.org/wiki/Playdia'],
+ wp_ngp:['Wikipedia（英語）｜Neo Geo Pocket（モノクロ版は北米で正式発売されず）','https://en.wikipedia.org/wiki/Neo_Geo_Pocket'],
+ wp_ws:['Wikipedia（英語）｜WonderSwan（全機種が日本のみで発売）','https://en.wikipedia.org/wiki/WonderSwan'],
  media:['Museum of Obsolete Media｜家庭用ゲーム機の記録媒体','https://obsoletemedia.org/data/video-game-console-media/']
 };
 window.platformRows = `
 brown-box|ブラウンボックス|Brown Box|Sanders Associates|T|||1968|ラルフ・ベアらが開発した家庭用テレビゲームの試作機。Smithsonianでは製作年を1967–1968年と記録している。発売されていないため、年表上だけ1968年に置く。後のMagnavox Odysseyの原型。|brown,odyssey
 odyssey|Magnavox Odyssey||Magnavox|H||1972||テレビにつないで遊ぶ初期の市販家庭用機。画面に貼るシートや付属品を組み合わせて遊んだ。|odyssey
-home-pong|Atari Home Pong|Sears Tele-Games Pong|Atari / Sears|H||1975||アーケード版Pongを家庭向けにした専用機。ここで扱うのはSearsで販売された家庭用モデルで、1972年の業務用Pongとは別。|strong
+home-pong|Atari Home Pong|Sears Tele-Games Pong|Atari / Sears|H|-|1975||アーケード版Pongを家庭向けにした専用機。ここで扱うのはSearsで販売された家庭用モデルで、1972年の業務用Pongとは別。家庭用版はSearsの専売品として米国で売られ、日本での正式発売は確認できない。|strong,wp_pong
 channel-f|Fairchild Channel F|Video Entertainment System|Fairchild|H||1976||交換式ROMカートリッジを採用した初期の家庭用機。ソフトを換えて遊ぶという販売モデルの先駆け。|strong,media
 rca-studio-ii|RCA Studio II||RCA|H||1977||本体に数字キーを備える初期のカートリッジ式ゲーム機。白黒表示でゲームを描いた。|media
-color-tv-game-6|カラーテレビゲーム6||任天堂|H|1977|||テレビにつないで内蔵の対戦ゲームを遊ぶ専用機。カートリッジでソフトを交換する方式ではない。|n
+color-tv-game-6|カラーテレビゲーム6||任天堂|H|1977|-||テレビにつないで内蔵の対戦ゲームを遊ぶ専用機。カートリッジでソフトを交換する方式ではない。カラーテレビゲームのシリーズは日本のみで発売された。|n,wp_colortv
 atari-2600|Atari VCS|Atari 2600|Atari|H||1977||登場時の名称はVideo Computer System。後にAtari 2600と改称された。日本向けのAtari 2800は別カード。|strong,media
 odyssey2|オデッセイ2|Magnavox Odyssey²|Magnavox|H|1982|1978||交換式カートリッジと本体のキーボードを備えた、初代Odysseyとは別の世代。日本は資料によって月が異なるため年のみ掲載。|media
-cassette-vision|カセットビジョン||エポック社|H|1981-07|||エポック社のカートリッジ式家庭用ゲーム機。本体には複数の操作部が組み込まれた。|media
-intellivision|Intellivision||Mattel Electronics|H||1980||方向入力用ディスクと数字キーが特徴。年表は米国の全国展開年で、先行販売は含めない。|media
+cassette-vision|カセットビジョン||エポック社|H|1981-07|-||エポック社のカートリッジ式家庭用ゲーム機。本体には複数の操作部が組み込まれた。日本のみで発売され、米国では発売されていない。|media,wp_cv
+intellivision|Intellivision||Mattel Electronics|H|1982-07|1980||方向入力用ディスクと数字キーが特徴。年表は米国の全国展開年で、先行販売は含めない。日本ではバンダイが1982年7月に49,800円で発売した。|media,wp_intv_ja
 game-and-watch|ゲーム＆ウオッチ|Game & Watch|任天堂|P|1980-04-28|1980||液晶・時計・ゲームを一体にしたシリーズ。国内日は最初の機種「ボール」を基準とする。|n,nen
-colecovision|ColecoVision||Coleco|H||1982||『Donkey Kong』などのアーケード移植を展開した米国のカートリッジ機。|media
+colecovision|ColecoVision||Coleco|H|-|1982||『Donkey Kong』などのアーケード移植を展開した米国のカートリッジ機。発売地域は北米と欧州で、日本では正式発売されていない。|media,wp_coleco
 vectrex|光速船|Vectrex|GCE / ミルトン・ブラッドリー / バンダイ（日本）|H|1983|1982||画面を内蔵し、ベクタースキャンで線を描く家庭用機。日本ではバンダイが光速船として展開した。|media
 famicom|ファミリーコンピュータ|Nintendo Entertainment System / NES|任天堂|H|1983-07-15|1985-10||ファミコンの海外仕様がNES。米国欄はニューヨークでの先行販売を示す。米国の全国展開は1986年。|f,nen
-sg-1000|SG-1000||セガ|H|1983-07-15|||ファミコンと同日に日本で発売されたセガの初期家庭用機。海外には展開先があるが、米国欄とは区別する。|sega
+sg-1000|SG-1000||セガ|H|1983-07-15|-||ファミコンと同日に日本で発売されたセガの初期家庭用機。海外には展開先があるが、米国欄とは区別する。|sega,wp_sg1000
 atari-2800|Atari 2800||Atari|H|1983|||Atari 2600系を日本市場向けにしたモデル。米国の元モデルの発売はAtari VCSのカードを参照。|strong
-super-cassette-vision|スーパーカセットビジョン||エポック社|H|1984-07|||カセットビジョンの後継機。海外展開の有無と米国発売の有無は同じではない。|media
+super-cassette-vision|スーパーカセットビジョン||エポック社|H|1984-07|-||カセットビジョンの後継機。海外展開の有無と米国発売の有無は同じではない。発売地域は日本と欧州（フランス）で、米国では発売されていない。|media,wp_scv
 mark-iii|セガ・マークIII|Sega Master System|セガ|H|1985-10-20|1986||海外向けMaster Systemは外装・仕様に違いがある同系統の機種。日本では1987年に「マスターシステム」名の別モデルも発売された。|sega
-fds|ファミリーコンピュータ ディスクシステム||任天堂|X|1986-02-21|||ファミコン用の拡張機器。ディスクカードを使い、店頭での書き換えサービスが行われた。|f
-atari-7800|Atari 7800||Atari|H||1986||一般流通での米国発売年を採用。Atari 2600用ゲームとの互換性を持つ。|media
+fds|ファミリーコンピュータ ディスクシステム||任天堂|X|1986-02-21|-||ファミコン用の拡張機器。ディスクカードを使い、店頭での書き換えサービスが行われた。1986年に米国発売が発表されたが、1988年までに中止された。|f,wp_fds
+atari-7800|Atari 7800||Atari|H|-|1986||一般流通での米国発売年を採用。Atari 2600用ゲームとの互換性を持つ。発売地域は北米と欧州で、日本では発売されていない。|media,wp_7800
 pc-engine|PCエンジン|TurboGrafx-16|NECホームエレクトロニクス / ハドソン|H|1987-10-30|1989||日本では小型のゲームカード「HuCARD」を採用。米国版では外装と名称が異なる。|media
 pc-engine-cd|PCエンジン CD-ROM²|TurboGrafx-CD|NECホームエレクトロニクス / ハドソン|X|1988-12-04|1989||PCエンジン系のCD-ROM拡張。音声や大きなデータを活用するソフトが登場した。|media
 megadrive|メガドライブ|Sega Genesis|セガ|H|1988-10-29|1989||セガの16ビット機。米国ではGenesisとして展開され、欧州のMega Drive表記とは異なる。|sega
@@ -56,7 +69,7 @@ pc-engine-gt|PCエンジンGT|TurboExpress|NECホームエレクトロニクス|
 mega-cd|メガCD|Sega CD|セガ|X|1991-12-12|1992||メガドライブ用CD-ROM拡張。追加の処理能力とCDの容量を使える。|sega
 3do|3DO REAL|Panasonic R.E.A.L. 3DO Interactive Multiplayer|松下電器 / The 3DO Company|H|1994-03-20|1993-10||初代FZ-1を掲載。3DO社が規格を提供し、松下電器などが機器を製造した。CD-ROMのゲームとマルチメディア体験を前面に出した。|real_launch,real,media
 jaguar|Atari Jaguar||Atari|H|1994|1993||米国は限定地域での初回発売年。全国展開とは区別し、日本は年までを掲載した。|media
-playdia|プレイディア||バンダイ|H|1994-09|||赤外線リモコンとCD-ROMを使う機種。映像を選択肢で進める作品などが発売された。|media
+playdia|プレイディア||バンダイ|H|1994-09|-||赤外線リモコンとCD-ROMを使う機種。映像を選択肢で進める作品などが発売された。日本のみで発売された。|media,wp_playdia
 saturn|セガサターン|Sega Saturn|セガ|H|1994-11-22|1995-05||CD-ROMを使う32ビット世代の据置機。米国では当初予定より早く、一部店舗で発売された。|sega
 32x|スーパー32X|Sega 32X|セガ|X|1994-12-03|1994-11||メガドライブ／Genesis用の拡張機器。32X専用カートリッジがあり、セガサターンとは別系統。|sega
 playstation|プレイステーション|PlayStation / PS1|ソニー・コンピュータエンタテインメント|H|1994-12-03|1995-09||CD-ROMを採用したソニー初のPlayStation。初期の日本・米国向けハードとソフトには地域の互換性制約があった。|sony,sony95
@@ -64,12 +77,12 @@ virtual-boy|バーチャルボーイ|Virtual Boy|任天堂|H|1995-07-21|1995-08|
 pippin|ピピンアットマーク|Bandai Pippin @WORLD|バンダイ / Apple|H|1996-03|1996||AppleのPippin規格を使ったCD-ROM対応機。日本と米国で商品名が異なる。米国の発表日や販売予定と実売時期を区別し、ここでは年までを載せる。日本は一般販売の月を採用し、それ以前の試験販売は含めない。|pippin,pippin_jp,apple
 nintendo64|NINTENDO 64|Nintendo 64|任天堂|H|1996-06-23|1996-09||カートリッジを採用した3D世代の据置機。標準コントローラにアナログスティックを備えた。|n,nen
 gbc|ゲームボーイカラー|Game Boy Color|任天堂|P|1998-10-21|1998-11||カラー液晶への移行。従来のゲームボーイ用ソフトも動作する。|n,nen
-neo-geo-pocket|ネオジオポケット||SNK|P|1998-10|||SNKのモノクロ液晶携帯機。米国でも発売されたカラー版とは分けて掲載した。|media
+neo-geo-pocket|ネオジオポケット||SNK|P|1998-10|-||SNKのモノクロ液晶携帯機。米国でも発売されたカラー版とは分けて掲載した。モノクロ版は北米で正式発売されず、通販で2台が売れただけだった。|media,wp_ngp
 dreamcast|ドリームキャスト|Dreamcast|セガ|H|1998-11-27|1999-09-09||セガ最後の家庭用据置プラットフォーム。通信用モデムや、画面を備えたビジュアルメモリを活用した。|sega
-wonderswan|ワンダースワン||バンダイ|P|1999-03-04|||横向き・縦向きの両方で遊べるボタン配置。日本で展開された携帯機。|media
+wonderswan|ワンダースワン||バンダイ|P|1999-03-04|-||横向き・縦向きの両方で遊べるボタン配置。日本で展開された携帯機。米国展開の計画はあったが、どの機種も日本国外では正式発売されなかった。|media,wp_ws
 neo-geo-pocket-color|ネオジオポケットカラー|Neo Geo Pocket Color|SNK|P|1999-03|1999||カラー化した後継機。SNKのアーケード作品をもとにした携帯向けタイトルも発売された。|media
 ps2|プレイステーション2|PlayStation 2 / PS2|ソニー・コンピュータエンタテインメント|H|2000-03-04|2000-10-26||ゲームのほかDVDビデオの再生にも対応。初代PlayStation用ゲームとの互換性を持つ。|sony,media
-wonderswan-color|ワンダースワンカラー||バンダイ|P|2000-12-09|||液晶をカラー化したワンダースワン。縦横に持ち替えられる設計を引き継いだ。|media
+wonderswan-color|ワンダースワンカラー||バンダイ|P|2000-12-09|-||液晶をカラー化したワンダースワン。縦横に持ち替えられる設計を引き継いだ。シリーズのどの機種も日本国外では正式発売されなかった。|media,wp_ws
 gba|ゲームボーイアドバンス|Game Boy Advance|任天堂|P|2001-03-21|2001-06-11||横長の本体にL/Rボタンを搭載。従来のゲームボーイ系のゲームにも対応した。|n,nen
 gamecube|ニンテンドーゲームキューブ|Nintendo GameCube|任天堂|H|2001-09-14|2001-11-18||小型の光ディスクを採用した任天堂の据置機。日本と米国で発売が約2か月ずれた。|n,nen
 xbox|Xbox||マイクロソフト|H|2002-02-22|2001-11-15||マイクロソフト初の据置ゲーム機。米国が先行し、翌年に日本で発売された。|xbox
