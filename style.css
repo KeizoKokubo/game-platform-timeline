@@ -99,3 +99,4 @@ dialog::backdrop { background: #191131bb; }
 .event-story:hover strong, .game-story:hover strong { text-decoration: underline; }
 @media(max-width:960px) { .year { grid-template-columns: 72px minmax(0,1fr) 155px; } .cards { grid-template-columns: 1fr; } }
 @media(max-width:650px) { .year { display:block; } .game-shelf { margin-top:8px; } .cards:empty { display:none; } }
+.spec-source { font-size: .85rem; line-height: 1.7; margin-top: .4rem; }

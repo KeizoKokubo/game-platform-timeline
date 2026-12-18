@@ -226,7 +226,7 @@ window.hardwareDetails = {
   "famicom": {
     "article": "Family Computer",
     "cpu": "リコー RP2A03",
-    "memory": "主RAM 2 KB",
+    "memory": "主RAM 2 KB、映像用2 KB",
     "feature": "PPUが背景とスプライトを描画",
     "games": "スーパーマリオブラザーズ、ドンキーコング",
     "tagline": "二コンのマイクで、弟も一言",
@@ -234,7 +234,7 @@ window.hardwareDetails = {
   },
   "sg-1000": {
     "article": "SG-1000",
-    "cpu": "Z80互換",
+    "cpu": "Z80A",
     "memory": "主RAM 1 KB、映像用16 KB",
     "feature": "カートリッジ交換式",
     "games": "サファリハンティング、ガールズガーデン",
@@ -306,8 +306,8 @@ window.hardwareDetails = {
   },
   "megadrive": {
     "article": "Sega Genesis",
-    "cpu": "Motorola 68000、補助Z80",
-    "memory": "主RAM 64 KB、映像用64 KB",
+    "cpu": "Motorola 68000、補助Z80A",
+    "memory": "主RAM 64 KB＋Z80用8 KB、映像用64 KB",
     "feature": "YM2612によるFM音源",
     "games": "ソニック・ザ・ヘッジホッグ、ベア・ナックル",
     "tagline": "青いハリネズミにつき、スピード注意",
@@ -333,7 +333,7 @@ window.hardwareDetails = {
   },
   "game-gear": {
     "article": "Game Gear",
-    "cpu": "Z80互換",
+    "cpu": "Z80A",
     "memory": "主RAM 8 KB、映像用16 KB",
     "feature": "バックライト付きカラー液晶",
     "games": "コラムス、ソニック＆テイルス",
@@ -369,8 +369,8 @@ window.hardwareDetails = {
   },
   "mega-cd": {
     "article": "Sega CD",
-    "cpu": "追加のMotorola 68000",
-    "memory": "プログラム用512 KB、ワードRAM 256 KB",
+    "cpu": "追加のMotorola 68000（12.5 MHz）",
+    "memory": "プログラム・画像・音声用6 Mbit、PCM波形用512 Kbitほか",
     "feature": "画像の回転・拡大縮小用回路を追加",
     "games": "ソニック・ザ・ヘッジホッグCD、シルフィード",
     "tagline": "メガドラに音楽室を増築しました",
@@ -406,7 +406,7 @@ window.hardwareDetails = {
   "saturn": {
     "article": "Sega Saturn",
     "cpu": "日立SH-2を2基",
-    "memory": "主RAM 2 MB",
+    "memory": "作業用16 Mbit（2 MB）、映像用12 Mbit",
     "feature": "VDP1・VDP2が図形と背景を分担",
     "games": "バーチャファイター2、NiGHTS",
     "tagline": "土星の下で、SH-2が二人三脚",
@@ -415,7 +415,7 @@ window.hardwareDetails = {
   "32x": {
     "article": "32X",
     "cpu": "日立SH-2を2基追加",
-    "memory": "主RAM 256 KB、画像用256 KB",
+    "memory": "RAM 2 Mbit（256 KB）、映像用2 Mbit",
     "feature": "本体と拡張機の映像を合成",
     "games": "バーチャレーシング デラックス、スター・ウォーズ アーケード",
     "tagline": "メガドラの頭に、32ビットの重ね着",
@@ -451,7 +451,7 @@ window.hardwareDetails = {
   "nintendo64": {
     "article": "Nintendo 64",
     "cpu": "NEC VR4300",
-    "memory": "標準4 MB、増設時8 MB",
+    "memory": "RDRAM 36 Mbit（標準構成）",
     "feature": "アナログの3Dスティックを搭載",
     "games": "スーパーマリオ64、ゼルダの伝説 時のオカリナ",
     "tagline": "三つ又の持ち手に、手は二本",
@@ -477,8 +477,8 @@ window.hardwareDetails = {
   },
   "dreamcast": {
     "article": "Dreamcast",
-    "cpu": "日立SH-4",
-    "memory": "主RAM 16 MB、映像用8 MB",
+    "cpu": "日立SH-4（200 MHz）",
+    "memory": "メイン16 MB、テクスチャ用8 MB、サウンド用2 MB",
     "feature": "GD-ROMと液晶付きビジュアルメモリ",
     "games": "ソニックアドベンチャー、シェンムー",
     "tagline": "メモリーカードのくせに、ひとりで遊べる",
@@ -505,8 +505,8 @@ window.hardwareDetails = {
   "ps2": {
     "article": "PlayStation 2",
     "cpu": "Emotion Engine",
-    "memory": "主RAM 32 MB、描画用4 MB",
-    "feature": "DVD-ROMとGraphics Synthesizerを採用",
+    "memory": "メインメモリ32 MB",
+    "feature": "DVD-ROMとCD-ROMに対応し、Graphics Synthesizerで描画",
     "games": "ファイナルファンタジーX、ICO",
     "tagline": "昼は冒険、夜は家族のDVD係",
     "taglineNote": "DVDドライブを搭載し、ゲームのほかに市販のDVDビデオも再生できる。"
@@ -523,7 +523,7 @@ window.hardwareDetails = {
   "gba": {
     "article": "Game Boy Advance",
     "cpu": "ARM7TDMI",
-    "memory": "作業用256 KB＋内蔵32 KB",
+    "memory": "外部WRAM 256 KB＋CPU内32 KB・映像用96 KB",
     "feature": "240×160ドットの液晶とL・Rボタン",
     "games": "黄金の太陽 開かれし封印、メトロイド フュージョン",
     "tagline": "横に広がる冒険、肩にはLとR",
@@ -532,7 +532,7 @@ window.hardwareDetails = {
   "gamecube": {
     "article": "GameCube",
     "cpu": "IBM Gekko",
-    "memory": "主メモリ24 MB、補助16 MB",
+    "memory": "メインメモリ24 MB、Aメモリ16 MB",
     "feature": "8 cmの専用光ディスク",
     "games": "大乱闘スマッシュブラザーズDX、ピクミン",
     "tagline": "取っ手はあるけど、お弁当は入ってません",
@@ -550,7 +550,7 @@ window.hardwareDetails = {
   "gba-sp": {
     "article": "Game Boy Advance SP",
     "cpu": "ARM7TDMI",
-    "memory": "作業用256 KB＋内蔵32 KB",
+    "memory": "外部WRAM 256 KB＋CPU内32 KB・映像用96 KB",
     "feature": "折りたたみ式。初期型はフロントライト付き",
     "games": "ポケットモンスター ファイアレッド・リーフグリーン",
     "tagline": "パタンと閉じて、冒険にしおりを",
@@ -702,41 +702,73 @@ window.hardwareDetails = {
   }
 };
 
+// 仕様（CPU・メモリなど）の一次資料。ここに無い機種は英語版Wikipediaを参照中。
+window.specSources = {
+ "channel-f":[["Computer History Museum｜Channel F（F8を初採用）", "https://www.computerhistory.org/revolution/computer-games/16/210/869"]],
+ "atari-2600":[["Computer History Museum｜VCS開発試作機（RAM 128バイト）", "https://www.computerhistory.org/collections/catalog/X725.86"]],
+ "sg-1000":[["セガ｜セガハード大百科 SG-1000（仕様）", "https://www.sega.jp/history/hard/sg1000/index.html"]],
+ "megadrive":[["セガ｜セガハード大百科 メガドライブ（仕様）", "https://www.sega.jp/history/hard/megadrive/index.html"]],
+ "game-gear":[["セガ｜セガハード大百科 ゲームギア（仕様）", "https://www.sega.jp/history/hard/gamegear/index.html"]],
+ "mega-cd":[["セガ｜セガハード大百科 メガCD（仕様）", "https://www.sega.jp/history/hard/mega-cd/index.html"]],
+ "saturn":[["セガ｜セガハード大百科 セガサターン（仕様）", "https://www.sega.jp/history/hard/segasaturn/index.html"]],
+ "32x":[["セガ｜セガハード大百科 スーパー32X（仕様）", "https://www.sega.jp/history/hard/super32x/index.html"]],
+ "dreamcast":[["セガ｜セガハード大百科 ドリームキャスト（仕様）", "https://www.sega.jp/history/hard/dreamcast/index.html"]],
+ "famicom":[["Nintendo UK｜NES技術仕様（CPU・メモリ）", "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-Entertainment-System/Technical-Details/Technical-Details-627027.html"]],
+ "super-famicom":[["Nintendo UK｜Super Nintendo技術仕様（CPU・メモリ・モード7）", "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Super-Nintendo/Technical-Details/Technical-Details-627042.html"]],
+ "nintendo64":[["Nintendo UK｜Nintendo 64技術仕様（CPU・メモリ）", "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-64/Technical-Details/Technical-Details-627050.html"]],
+ "game-boy":[["Nintendo UK｜Game Boy（CPU・RAM・画面）", "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy/Game-Boy-627031.html"]],
+ "gba":[["Nintendo UK｜Game Boy Advance（CPU・メモリ・画面）", "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy-Advance/Game-Boy-Advance-627139.html"]],
+ "gba-sp":[["Nintendo UK｜Game Boy Advance SP（CPU・メモリ・ライト）", "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy-Advance-SP/Game-Boy-Advance-SP-627141.html"]],
+ "gamecube":[["任天堂｜ニンテンドーゲームキューブ 本体仕様", "https://www.nintendo.co.jp/ngc/specific/index.html"]],
+ "nintendo-ds":[["任天堂｜ニンテンドーDS 仕様（CPU・タッチスクリーン）", "https://www.nintendo.co.jp/ds/spec/index.html"]],
+ "wii-u":[["任天堂｜Wii U 仕様（CPU）", "https://www.nintendo.co.jp/wiiu/hardware/specs/index.html"]],
+ "switch":[["Nintendo（マレーシア）｜Nintendo Switch 本体仕様（CPU）", "https://www.nintendo.com/my/hardware/switch/modal/specs/body.html"]],
+ "ps2":[["SCE｜次世代PlayStation発表資料 1999年3月（CPU・メモリ）", "https://sonyinteractive.com/uploads/sites/5/2023/02/990302_3.pdf"], ["SCE｜同 基本仕様（DVD-ROM・GS）", "https://sonyinteractive.com/uploads/sites/5/2023/02/990302_4.pdf"]],
+ "ps4":[["SCE｜PS4発表のプレスリリース（CPU・メモリ）", "https://sonyinteractive.com/en/press-releases/sony-computer-entertainment-inc-introduces-playstation4-ps4/"]],
+ "ps5":[["PlayStation Blog｜PS5ハードウェア仕様", "https://blog.playstation.com/2020/03/18/unveiling-new-details-of-playstation-5-hardware-technical-specs/"]],
+ "xbox-series":[["Microsoft｜Xbox Series Xの技術解説（仕様）", "https://ukstories.microsoft.com/features/xbox-series-x-a-closer-look-at-the-technology-powering-the-next-generation/"], ["Xbox｜Xbox Series S 製品仕様", "https://www.xbox.com/en-us/consoles/xbox-series-s"]]
+};
+
 window.historyEvents = [
   {
     "date": "1976",
     "context": "米国",
     "title": "ROMカートリッジでソフト交換",
-    "body": "フェアチャイルドのChannel Fは、ゲームのプログラムをROMに収めたカートリッジを採用した。テレビにつないだ本体を買い替えず、別の作品を買い足せる。のちの家庭用ゲーム機を支える売り方がここに見える。",
-    "source": "https://en.wikipedia.org/wiki/Fairchild_Channel_F"
+    "body": "フェアチャイルドのChannel Fは、ソフトを差し替えられるカートリッジを採用した初期の家庭用機で、F8マイクロプロセッサーを初めて製品に載せた。本体を買い替えず、別の作品を買い足せる。のちの家庭用ゲーム機を支える売り方がここに見える。",
+    "source": "https://www.computerhistory.org/revolution/computer-games/16/210/869",
+    "sourceLabel": "Computer History Museum｜Channel F Video Entertainment System"
   },
   {
     "date": "1980-04-28",
     "context": "日本",
     "title": "携帯ゲームが時計と一緒にポケットへ",
-    "body": "任天堂のゲーム＆ウオッチ第1作『ボール』は、液晶ゲームと時計を手のひらサイズにまとめた。ゲームごとに専用機を持ち歩く時代から、のちにはカートリッジを替えて遊ぶゲームボーイへと形が変わっていく。",
-    "source": "https://en.wikipedia.org/wiki/Game_%26_Watch"
+    "body": "任天堂のゲーム＆ウオッチ第1作『ボール』は、1台に1つのゲームを収めた手のひらサイズの液晶ゲーム機で、時計機能も備えた。ゲームごとに専用機を持ち歩く時代から、のちにはカートリッジを替えて遊ぶゲームボーイへと形が変わっていく。",
+    "source": "https://iwataasks.nintendo.com/interviews/clubn/game-and-watch-ball-reward/0/1",
+    "sourceLabel": "Nintendo｜社長が訊く：ゲーム＆ウオッチ ボール（英語版）"
   },
   {
     "date": "1983",
     "context": "北米",
     "title": "アタリショック",
-    "body": "北米では家庭用ゲームの供給が膨らみ、売れ残りと値崩れが小売店やメーカーを直撃した。一本の失敗作だけでは説明できない市場の急縮小だった。同じ年、日本ではファミコンとSG-1000が発売されている。",
-    "source": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983"
+    "body": "北米では参入した開発会社が新作を次々に投入し、出来の粗いソフトも店頭にあふれた。性能を上げるパソコンとの競争も重なり、家庭用ゲーム機の市場はほぼ崩れた。一本の失敗作だけでは説明できない急縮小だった。同じ年、日本ではファミコンとSG-1000が発売されている。",
+    "source": "https://www.museumofplay.org/blog/what-video-game-crash/",
+    "sourceLabel": "The Strong National Museum of Play｜What Video Game Crash?"
   },
   {
     "date": "1988-12-04",
     "context": "日本",
     "title": "CD-ROMが家庭用ゲーム機へ",
     "body": "PCエンジン用CD-ROM²が登場。大容量の光ディスクによって、長いせりふを声で聞かせたり、楽曲をCD音源で流したりできた。容量と引き換えに、読み込みを待つ時間もゲーム体験の一部になった。",
-    "source": "https://en.wikipedia.org/wiki/TurboGrafx-CD"
+    "source": "https://en.wikipedia.org/wiki/TurboGrafx-CD",
+    "sourceLabel": "英語版Wikipedia｜TurboGrafx-CD（一次資料は未確認）"
   },
   {
     "date": "1989-03",
     "context": "欧州",
     "title": "WWWの構想が生まれる",
     "body": "CERNのティム・バーナーズ＝リーが、研究資料をリンクで結ぶ仕組みを提案した。翌年にはブラウザーとサーバーが動き始める。ゲームの攻略記事や公式サイトをリンクでたどる習慣も、この仕組みの上にある。",
-    "source": "https://home.cern/science/computing/the-birth-of-the-web"
+    "source": "https://home.cern/science/computing/the-birth-of-the-web",
+    "sourceLabel": "CERN｜The birth of the Web"
   },
   {
     "date": "1996-06-23",
@@ -749,22 +781,25 @@ window.historyEvents = [
     "date": "1997",
     "context": "米国",
     "title": "オンラインRPGで世界を共有",
-    "body": "PC用『Ultima Online』では、多数のプレイヤーが同じ世界に接続し、冒険のほかに取引や生産も楽しめた。自分がログアウトしても街には他のプレイヤーが残る。オンラインゲームの特徴を広く伝えた作品の一つだ。",
-    "source": "https://en.wikipedia.org/wiki/Ultima_Online"
+    "body": "1997年9月に始まったPC用『Ultima Online』では、多数のプレイヤーが同じ世界に接続した。戦うだけでなく、鉱夫や木こりのような技能を自由に育てて暮らせる。オンラインゲームの特徴を広く伝えた作品の一つだ。",
+    "source": "https://uo.com/?p=1469",
+    "sourceLabel": "Ultima Online公式｜15周年時のEAプレスリリース"
   },
   {
     "date": "1998-11-27",
     "context": "日本",
     "title": "ゲーム機にモデムを標準搭載",
-    "body": "国内で発売されたドリームキャストは、電話回線につなぐモデムを標準装備した。家庭のテレビからネットに接続でき、のちに『ファンタシースターオンライン』で離れたプレイヤー同士が冒険を共にした。",
-    "source": "https://en.wikipedia.org/wiki/Dreamcast"
+    "body": "国内で発売されたドリームキャストは、インターネット用のモデムを標準装備した。家庭のテレビからウェブを閲覧し、チャットやオンラインゲームで離れた人と遊べる。ネットワーク機能を生かした作品も多数発売された。",
+    "source": "https://www.sega.jp/history/hard/dreamcast/index.html",
+    "sourceLabel": "セガ｜セガハード大百科 ドリームキャスト"
   },
   {
     "date": "1999-02",
     "context": "日本",
     "title": "iモード、携帯電話をネットの入口に",
     "body": "NTTドコモのiモードは、携帯電話からメールや各種サイトを利用できるサービスとして始まった。ゲーム攻略情報を外出先で読む入口になり、後にはiアプリ対応端末でゲームそのものも楽しめるようになった。",
-    "source": "https://www.docomo.ne.jp/info/news_release/2019/10/29_00.html"
+    "source": "https://www.docomo.ne.jp/info/news_release/2019/10/29_00.html",
+    "sourceLabel": "NTTドコモ｜報道発表資料"
   },
   {
     "date": "2000-03-04",
@@ -799,7 +834,8 @@ window.historyEvents = [
     "context": "米国",
     "title": "初代iPhone発売",
     "body": "画面に直接触れて操作する初代iPhoneが米国で発売された。翌年のApp Store開設で、専用機を持っていない人にも、普段使う電話にゲームを追加して遊ぶ道が開けた。",
-    "source": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/"
+    "source": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/",
+    "sourceLabel": "Apple Newsroom｜iPhone発売の告知（2007年6月）"
   },
   {
     "date": "2011-06-06",
@@ -819,8 +855,9 @@ window.historyEvents = [
     "date": "2013-11-15",
     "context": "北米",
     "title": "コントローラーにSHAREボタン",
-    "body": "PlayStation 4のコントローラーには、プレイ画面の録画・スクリーンショット・配信を呼び出すSHAREボタンが付いた。遊んでいる場面を他人に見せることが、ボタン一つの標準機能になった。",
-    "source": "https://en.wikipedia.org/wiki/PlayStation_4"
+    "body": "PlayStation 4のコントローラーにはSHAREボタンが付いた。押すと直前数分のプレイを振り返って切り出し、遊び続けながら動画をアップロードできる。画像や動画をSNSで友人に見せることが、ボタン一つの標準機能になった。",
+    "source": "https://sonyinteractive.com/en/press-releases/sony-computer-entertainment-inc-introduces-playstation4-ps4/",
+    "sourceLabel": "SCE｜PS4発表のプレスリリース（2013年2月）"
   },
   {
     "date": "2017-06-01",
@@ -849,43 +886,49 @@ window.featuredGames = [
     "date": "1976",
     "context": "アーケード → Atari VCS",
     "title": "Breakout（ブレイクアウト）",
-    "body": "パドルで球を跳ね返してブロックを崩す。アーケードで知られた遊びがAtari VCSにも移植され、回転式パドルを使う家庭用機の楽しさを一目で説明できる作品になった。",
-    "source": "https://en.wikipedia.org/wiki/Breakout_(video_game)"
+    "body": "パドルで球を跳ね返してブロックを崩す。1976年にアーケードで登場し、1978年にはAtari VCS（2600）用のカートリッジ版も出た。同機で長く親しまれた一本になった。",
+    "source": "https://www.computerhistory.org/revolution/artifact/185/756",
+    "sourceLabel": "Computer History Museum｜Breakout game cartridge"
   },
   {
     "date": "1980",
     "context": "アーケード → Atari 2600",
     "title": "パックマン",
-    "body": "迷路で追いかけっこをするパックマンは、キャラクターそのものが目印になった。Atari 2600版はアーケード版との出来に差があったものの、有名作を家で遊びたいという期待の大きさを示した。",
-    "source": "https://en.wikipedia.org/wiki/Pac-Man_(Atari_2600_video_game)"
+    "body": "迷路で追いかけっこをするパックマンは、キャラクターそのものが目印になった。1982年に出た家庭用のAtari版は700万本以上を売り、有名作を家で遊びたいという期待の大きさを示した。",
+    "source": "https://artsandculture.google.com/story/EQURMn3lzjV8JQ",
+    "sourceLabel": "The Strong（Google Arts & Culture）｜初期の家庭用ビデオゲーム"
   },
   {
     "date": "1985",
     "context": "ファミコン／NES",
     "title": "スーパーマリオブラザーズ",
-    "body": "走って跳ぶ操作と横に広がるコースを、家庭のテレビで何度でも練習できた。北米ではNES本体と組み合わせたセットも販売され、箱を開けて最初に遊ぶ一本になった。",
-    "source": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+    "body": "走って跳ぶ操作と横に広がるコースを、家庭のテレビで何度でも練習できた。横スクロールのアクションを代表する作品として、2015年に世界ビデオゲームの殿堂入りを果たした。",
+    "source": "https://www.museumofplay.org/games/super-mario-bros/",
+    "sourceLabel": "The Strong｜World Video Game Hall of Fame：Super Mario Bros."
   },
   {
     "date": "1989",
     "context": "ゲームボーイ版",
     "title": "テトリス",
-    "body": "短い時間でも遊べる落ちものパズルは携帯機と好相性。北米ではゲームボーイに同梱され、通信ケーブルがあれば二台での対戦もできた。",
-    "source": "https://en.wikipedia.org/wiki/Tetris_(Game_Boy_video_game)"
+    "body": "短い時間でも遊べる落ちものパズルは携帯機と好相性。北米では1989年のゲームボーイ発売時に本体と同梱され、携帯機の遊び方を広く知らせた。",
+    "source": "https://www.museumofplay.org/games/tetris/",
+    "sourceLabel": "The Strong｜World Video Game Hall of Fame：Tetris"
   },
   {
     "date": "1991",
     "context": "メガドライブ／Genesis",
     "title": "ソニック・ザ・ヘッジホッグ",
-    "body": "坂やループを高速で駆け抜ける画面が、メガドライブの個性を伝えた。北米ではGenesis本体の同梱ソフトにもなり、青いハリネズミがセガの顔として定着した。",
-    "source": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)"
+    "body": "坂やループを減速せずに駆け抜ける画面が、メガドライブの個性を伝えた。社内コンテストから生まれた青いハリネズミはセガの新しいマスコットになり、Genesis用ソフトで最も売れた作品になった。",
+    "source": "https://www.museumofplay.org/games/sonic-the-hedgehog/",
+    "sourceLabel": "The Strong｜World Video Game Hall of Fame：Sonic the Hedgehog"
   },
   {
     "date": "1991",
     "context": "アーケード → スーパーファミコン",
     "title": "ストリートファイターII",
-    "body": "ゲームセンターで人気を集めた対戦格闘が、翌1992年にスーパーファミコンへ移植された。六つの攻撃をコントローラーの六ボタンに割り当て、自宅で必殺技を練習して友人と対戦できた。",
-    "source": "https://en.wikipedia.org/wiki/Street_Fighter_II"
+    "body": "ゲームセンターで人気を集めた対戦格闘。任天堂との契約で、他社機より一年早くスーパーファミコンへ移植された。多彩な格闘スタイルと必殺技を、自宅で練習して友人と対戦できた。",
+    "source": "https://www.museumofplay.org/games/street-fighter-ii/",
+    "sourceLabel": "The Strong｜World Video Game Hall of Fame：Street Fighter II"
   },
   {
     "date": "1996-02-27",
@@ -898,8 +941,9 @@ window.featuredGames = [
     "date": "1997",
     "context": "PlayStation",
     "title": "ファイナルファンタジーVII（FFVII）",
-    "body": "国内のシリーズ本編がPlayStationに舞台を移した。CD-ROM三枚に収めた映像と物語は、シリーズのファンに、次に選ぶ本体としてPlayStationを意識させる理由になった。",
-    "source": "https://en.wikipedia.org/wiki/Final_Fantasy_VII"
+    "body": "開発はスーパーファミコン、さらにNINTENDO 64用ディスクドライブを検討したのち、PlayStationに移った。シリーズ初のCD-ROM作品で、三枚のディスクに収めたムービー演出は、次に選ぶ本体としてPlayStationを意識させる理由になった。",
+    "source": "https://www.museumofplay.org/games/final-fantasy-vii/",
+    "sourceLabel": "The Strong｜World Video Game Hall of Fame：Final Fantasy VII"
   },
   {
     "date": "2001-10-22",
@@ -926,8 +970,9 @@ window.featuredGames = [
     "date": "2006",
     "context": "Wii",
     "title": "Wii Sports",
-    "body": "リモコンを振るだけでテニスやボウリングの動きを試せた。北米では本体に同梱され、ゲームに不慣れな家族にもWiiを手渡してすぐ遊び方を伝えられた。",
-    "source": "https://en.wikipedia.org/wiki/Wii_Sports"
+    "body": "リモコンを振るだけでテニスやボウリングの動きを試せた。日本以外では本体に同梱され、ゲームに不慣れな人にも、親子でも、すぐ遊び方を伝えられた。",
+    "source": "https://www.museumofplay.org/games/wii-sports/",
+    "sourceLabel": "The Strong｜World Video Game Hall of Fame：Wii Sports"
   },
   {
     "date": "2008-03-27",
