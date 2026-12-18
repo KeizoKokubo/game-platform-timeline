@@ -12,7 +12,7 @@ ZIPを展開して `index.html` を開くだけで動作します。HTML、CSS�
 [GitHub Docs：公開元を設定する](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## データを追加する
-`data.js` の `platformRows` にパイプ区切りで1行追加します。順番と書式はファイル先頭に記載。日付の精度は `YYYY`、`YYYY-MM`、`YYYY-MM-DD` のいずれかです。正式な発売を資料で特定できない地域は空欄にします。試作機は発売日を空欄にし、開発年を入力します。日付の根拠のうち重要な例外は、各カードの説明欄に記載します。
+`data.js` の `platformRows` にパイプ区切りで1行追加します。順番と書式はファイル先頭に記載。日付の精度は `YYYY`、`YYYY-MM`、`YYYY-MM-DD` のいずれかです。資料で未発売を確認できた地域は `-` を入れます（画面では「未発売」）。正式な発売も未発売も資料で特定できない地域は空欄にします（画面では「掲載なし」）。試作機は発売日を空欄にし、開発年を入力します。日付の根拠のうち重要な例外は、各カードの説明欄に記載します。
 
 ## 更新とプレビュー
 

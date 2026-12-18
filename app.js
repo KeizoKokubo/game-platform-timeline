@@ -6,7 +6,9 @@ const create=(tag,attrs={},...children)=>{
  for(const c of children) if(c!=null)e.append(c); return e;
 };
 const types={H:'据置機',P:'携帯機',B:'据置・携帯両用',X:'拡張機器',T:'試作機'};
-const platforms=platformRows.map(([id,name,alias,maker,type,jp,us,proto,description,ref])=>({id,name,alias,maker,type,jp,us,proto,description,refs:ref.split(',')}));
+// 発売日欄の「-」は「資料で未発売を確認済み」。空欄（掲載なし）とは区別する。
+const NOT_RELEASED='-';
+const platforms=platformRows.map(([id,name,alias,maker,type,jp,us,proto,description,ref])=>({id,name,alias,maker,type,jp:jp===NOT_RELEASED?'':jp,us:us===NOT_RELEASED?'':us,notReleased:{jp:jp===NOT_RELEASED,us:us===NOT_RELEASED},proto,description,refs:ref.split(',')}));
 const decadeValues=['all',1960,1970,1980,1990,2000,2010,2020];
 const state={decade:'all'};
 const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[^\p{L}\p{N}]+/gu,'');
@@ -30,7 +32,7 @@ function icon(type){
 }
 function dateLine(p,key,detail=false){
  const label=(key==='jp'?'日本':'米国')+(detail?'での発売':'');
- return create('div',{class:'date-line'},create('span',{class:'region-tag '+key},label),p[key]?create('time',{datetime:p[key]},dateText(p[key])):create('span',{class:'empty-date'},p.proto?'発売なし（試作）':'掲載なし'));
+ return create('div',{class:'date-line'},create('span',{class:'region-tag '+key},label),p[key]?create('time',{datetime:p[key]},dateText(p[key])):create('span',{class:'empty-date'},p.proto?'発売なし（試作）':p.notReleased[key]?'未発売':'掲載なし'));
 }
 function dates(p,big=false){return create('div',{class:big?'detail-dates':'date-pair'},dateLine(p,'jp',big),dateLine(p,'us',big))}
 function title(p,tag,id){return create(tag,id?{id}:{},p.name,p.alias?create('span',{class:'alias'},'（'+p.alias+'）'):null)}
