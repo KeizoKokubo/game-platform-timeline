@@ -87,7 +87,7 @@ function storyButton(item, game) {
  button.addEventListener('click', () => {
    opener = button;
    const link = create('p', {class:'spec-source'}, '参考資料：',
-     create('a', {href:item.source, target:'_blank', rel:'noopener noreferrer'}, item.sourceLabel || '資料を読む'));
+     create('a', {href:item.source, target:'_blank', rel:'noopener noreferrer'}, item.sourceLabel || (item.source.includes('wikipedia.org') ? '英語版Wikipedia（一次資料は確認中）' : '資料を読む')));
    $('#detail-body').replaceChildren(create('span',{class:'chip'},label),
      create('h2',{id:'detail-title'},item.title), create('p',{class:'maker'},dateText(item.date) + ' · ' + item.context),
      create('p',{class:'story-body'},item.body), link);

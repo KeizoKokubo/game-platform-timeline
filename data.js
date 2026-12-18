@@ -758,6 +758,13 @@ window.historyEvents = [
     "sourceLabel": "CERN｜The birth of the Web"
   },
   {
+    "date": "1996-06-23",
+    "context": "日本",
+    "title": "アナログスティックで3D空間を歩く",
+    "body": "NINTENDO64のコントローラーは、倒し具合で速さを変えられる3Dスティックを中央に備えた。同日発売の『スーパーマリオ64』では、歩く・走るを指先の加減で切り替え、カメラを回しながら立体のステージを探索できた。十字キー中心だった操作の常識が変わり始める。",
+    "source": "https://en.wikipedia.org/wiki/Nintendo_64_controller"
+  },
+  {
     "date": "1997",
     "context": "米国",
     "title": "オンラインRPGで世界を共有",
@@ -782,12 +789,83 @@ window.historyEvents = [
     "sourceLabel": "NTTドコモ｜報道発表資料"
   },
   {
+    "date": "2000-03-04",
+    "context": "日本",
+    "title": "ゲーム機がDVDプレーヤーを兼ねる",
+    "body": "PlayStation 2はDVD-ROMを採用し、映画のDVDも再生できた。当時は単体のDVDプレーヤーがまだ高価で、「ゲーム機を買えば映画も観られる」ことが普及を後押しした。ゲーム機が居間の映像機器の座を取りにいった一例だ。",
+    "source": "https://en.wikipedia.org/wiki/PlayStation_2"
+  },
+  {
+    "date": "2002-11-15",
+    "context": "北米",
+    "title": "Xbox Liveでブロードバンド対戦",
+    "body": "MicrosoftはXbox向けにXbox Liveを始めた。ブロードバンド接続を前提に、全ソフト共通のゲーマータグ、フレンドリスト、ボイスチャットを用意した。ソフトごとに別々だったオンラインの入口を、本体側の仕組みにまとめた点が大きい。",
+    "source": "https://en.wikipedia.org/wiki/Xbox_Live"
+  },
+  {
+    "date": "2003-09-12",
+    "context": "米国",
+    "title": "Steamでダウンロード販売と自動更新",
+    "body": "ValveがPC向けにSteamを公開した。最初は自社ゲームの更新配信が主な役割だったが、やがて他社の作品も扱うダウンロード販売の場に育つ。パッケージを店で買う以外の流通が、家庭用機にも広がっていくきっかけの一つになった。",
+    "source": "https://en.wikipedia.org/wiki/Steam_(service)"
+  },
+  {
+    "date": "2005-11-22",
+    "context": "北米",
+    "title": "実績（Achievements）が遊びの記録に",
+    "body": "Xbox 360は、ソフトごとの達成条件を満たすと得点が貯まる「実績」を全タイトル共通の仕組みにした。得点はゲーマースコアとして他人にも見える。クリア以外の目標を作り出すこの仕組みは、のちにPlayStationのトロフィーなどにも広がった。",
+    "source": "https://en.wikipedia.org/wiki/Xbox_360"
+  },
+  {
     "date": "2007-06-29",
     "context": "米国",
     "title": "初代iPhone発売",
     "body": "画面に直接触れて操作する初代iPhoneが米国で発売された。翌年のApp Store開設で、専用機を持っていない人にも、普段使う電話にゲームを追加して遊ぶ道が開けた。",
     "source": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/",
     "sourceLabel": "Apple Newsroom｜iPhone発売の告知（2007年6月）"
+  },
+  {
+    "date": "2011-06-06",
+    "context": "米国",
+    "title": "Twitch、ゲーム配信が見るエンタメに",
+    "body": "ゲーム配信に特化したTwitchが独立したサービスとして始まった。上手なプレイや大会を、遊ぶのではなく見て楽しむ文化が広がる。のちのゲーム機には、配信や録画を前提にした機能が標準で載るようになった。",
+    "source": "https://en.wikipedia.org/wiki/Twitch_(service)"
+  },
+  {
+    "date": "2012-02-20",
+    "context": "日本",
+    "title": "基本無料とガチャがスマホで主流に",
+    "body": "スマートフォン向け『パズル＆ドラゴンズ』が配信された。ダウンロードは無料で、キャラクターを抽選で手に入れる「ガチャ」などで収益を得る。パッケージを買ってから遊ぶ形とは逆に、遊び始めてから払うかを選ぶ形が日本で大きく広がった。",
+    "source": "https://en.wikipedia.org/wiki/Puzzle_%26_Dragons"
+  },
+  {
+    "date": "2013-11-15",
+    "context": "北米",
+    "title": "コントローラーにSHAREボタン",
+    "body": "PlayStation 4のコントローラーにはSHAREボタンが付いた。押すと直前数分のプレイを振り返って切り出し、遊び続けながら動画をアップロードできる。画像や動画をSNSで友人に見せることが、ボタン一つの標準機能になった。",
+    "source": "https://sonyinteractive.com/en/press-releases/sony-computer-entertainment-inc-introduces-playstation4-ps4/",
+    "sourceLabel": "SCE｜PS4発表のプレスリリース（2013年2月）"
+  },
+  {
+    "date": "2017-06-01",
+    "context": "米国",
+    "title": "Xbox Game Pass、定額で遊び放題",
+    "body": "月額料金で多数のゲームを入れ替えながら遊べるXbox Game Passが始まった。のちに自社の新作を発売日から収録する方針も打ち出す。一本ずつ買う形に加えて、ゲームを「サービスとして契約する」選択肢が家庭用機に定着した。",
+    "source": "https://en.wikipedia.org/wiki/Xbox_Game_Pass"
+  },
+  {
+    "date": "2018-09",
+    "context": "世界",
+    "title": "機種をまたいだクロスプレイ",
+    "body": "ソニーが『フォートナイト』でPlayStation 4と他機種との対戦・協力を認めると発表し、主要な家庭用機・PC・スマホが同じ試合に並べるようになった。友だちと同じゲーム機を持っていなくても一緒に遊べる時代が近づいた。（月は発表時期を基準にした推定）",
+    "source": "https://en.wikipedia.org/wiki/Cross-platform_play"
+  },
+  {
+    "date": "2019-11-19",
+    "context": "北米・欧州",
+    "title": "Stadia、クラウドで遊ぶ挑戦",
+    "body": "GoogleのStadiaは、データセンターで動かしたゲームの映像をネットで送り届ける方式で始まった。高性能な本体がなくても遊べる構想だったが、2023年1月にサービスを終了した。クラウドゲーミングの可能性と難しさの両方を示した例だ。",
+    "source": "https://en.wikipedia.org/wiki/Google_Stadia"
   }
 ];
 window.featuredGames = [
@@ -840,6 +918,13 @@ window.featuredGames = [
     "sourceLabel": "The Strong｜World Video Game Hall of Fame：Street Fighter II"
   },
   {
+    "date": "1996-02-27",
+    "context": "ゲームボーイ",
+    "title": "ポケットモンスター 赤・緑",
+    "body": "集めたモンスターを通信ケーブルで交換し、対戦させる。二つのバージョンで出現するポケモンが違い、全部そろえるには友だちとの交換が欠かせなかった。発売から数年たったゲームボーイを再び売れる機種に押し上げた。",
+    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue"
+  },
+  {
     "date": "1997",
     "context": "PlayStation",
     "title": "ファイナルファンタジーVII（FFVII）",
@@ -848,11 +933,81 @@ window.featuredGames = [
     "sourceLabel": "The Strong｜World Video Game Hall of Fame：Final Fantasy VII"
   },
   {
+    "date": "2001-10-22",
+    "context": "PlayStation 2",
+    "title": "グランド・セフト・オートIII",
+    "body": "街全体を3Dで描き、どこへ行き何をするかをプレイヤーに委ねた。ミッションの合間に車で街を流すだけでも楽しめる作りは、「オープンワールド」というジャンルを家庭用機で広く知らせた。暴力表現をめぐる議論も呼んだ。",
+    "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_III"
+  },
+  {
+    "date": "2001-11-15",
+    "context": "Xbox",
+    "title": "Halo: Combat Evolved",
+    "body": "初代Xboxと同時に北米で発売されたSF一人称シューティング。左右のスティックで移動と視点を分ける操作を整え、コントローラーでも撃ち合いが快適にできることを示した。Xboxを代表するシリーズになった。",
+    "source": "https://en.wikipedia.org/wiki/Halo:_Combat_Evolved"
+  },
+  {
+    "date": "2005-05-19",
+    "context": "ニンテンドーDS",
+    "title": "脳を鍛える大人のDSトレーニング",
+    "body": "タッチペンで計算や音読を短時間こなし、「脳年齢」を毎日確かめる。ゲームを遊ばなかった大人や高齢者にもDSを手に取らせ、ゲーム機の利用者層を広げた代表例になった。",
+    "source": "https://en.wikipedia.org/wiki/Brain_Age:_Train_Your_Brain_in_Minutes_a_Day!"
+  },
+  {
     "date": "2006",
     "context": "Wii",
     "title": "Wii Sports",
     "body": "リモコンを振るだけでテニスやボウリングの動きを試せた。日本以外では本体に同梱され、ゲームに不慣れな人にも、親子でも、すぐ遊び方を伝えられた。",
     "source": "https://www.museumofplay.org/games/wii-sports/",
     "sourceLabel": "The Strong｜World Video Game Hall of Fame：Wii Sports"
+  },
+  {
+    "date": "2008-03-27",
+    "context": "PSP",
+    "title": "モンスターハンターポータブル 2nd G",
+    "body": "本体を持ち寄り、無線通信で最大四人が協力して大型モンスターに挑む。日本では友人と集まって遊ぶ「協力狩り」が流行し、PSPの販売を大きく押し上げた。",
+    "source": "https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite"
+  },
+  {
+    "date": "2011-11-18",
+    "context": "PC → 各機種",
+    "title": "Minecraft（マインクラフト）",
+    "body": "ブロックを掘って積み、自分だけの世界を組み立てる。開発中から有料で公開し、遊び手の声を受けて育てる手法でも注目された。のちに家庭用機・スマホにも広がり、学校の教材としても使われている。日付はPC版の正式版公開日。",
+    "source": "https://en.wikipedia.org/wiki/Minecraft"
+  },
+  {
+    "date": "2016-07-06",
+    "context": "スマートフォン",
+    "title": "Pokémon GO",
+    "body": "スマホのGPSを使い、現実の街を歩いてポケモンを探す位置情報ゲーム。公園や駅前に人が集まる光景が社会現象になった。日付は米国などでの配信開始日で、日本では同年7月22日に配信された。",
+    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go"
+  },
+  {
+    "date": "2017-03-03",
+    "context": "Nintendo Switch／Wii U",
+    "title": "ゼルダの伝説 ブレス オブ ザ ワイルド",
+    "body": "見えた場所にはほぼどこへでも登れる広大なハイラルを、物理法則や化学反応を組み合わせて攻略する。Switch本体と同じ日に発売され、テレビでも携帯でも同じ大作を続けて遊べる新しい機種の魅力を伝えた。",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild"
+  },
+  {
+    "date": "2017-09-26",
+    "context": "PC・家庭用機・スマホ",
+    "title": "フォートナイト バトルロイヤル",
+    "body": "百人が一つの島に降り、最後の一人（一組）になるまで戦う。基本無料で、見た目を変えるアイテムなどで収益を得た。機種をまたいだ対戦や、ゲーム内ライブイベントの場としても使われた。",
+    "source": "https://en.wikipedia.org/wiki/Fortnite_Battle_Royale"
+  },
+  {
+    "date": "2020-03-20",
+    "context": "Nintendo Switch",
+    "title": "あつまれ どうぶつの森",
+    "body": "無人島で家を建て、島を飾り、オンラインで友人の島を訪ねる。外出が難しくなった時期と重なり、ゲームの中で会って過ごす場所として世界中で遊ばれた。",
+    "source": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons"
+  },
+  {
+    "date": "2025-06-05",
+    "context": "Nintendo Switch 2",
+    "title": "マリオカート ワールド",
+    "body": "Switch 2と同じ日に発売されたレースゲーム。コースどうしがつながった広い世界を走り、最大24人でのレースにも対応した。新しい本体を手に取る最初の一本として選ばれた。",
+    "source": "https://en.wikipedia.org/wiki/Mario_Kart_World"
   }
 ];
