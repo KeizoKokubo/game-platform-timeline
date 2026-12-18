@@ -847,6 +847,13 @@ window.featuredGames = [
     "source": "https://en.wikipedia.org/wiki/Pac-Man_(Atari_2600_video_game)"
   },
   {
+    "date": "1982",
+    "context": "アーケード → ColecoVision",
+    "title": "ドンキーコング",
+    "body": "樽をよけて足場を登り、さらわれた女性を助ける。北米ではColecoVisionの同梱ソフトになり、アーケードの人気作を家でほぼそのまま遊べることが本体の売りになった。のちのマリオが「ジャンプマン」として初登場した作品でもある。",
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)"
+  },
+  {
     "date": "1985",
     "context": "ファミコン／NES",
     "title": "スーパーマリオブラザーズ",
@@ -854,11 +861,32 @@ window.featuredGames = [
     "source": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
   },
   {
+    "date": "1986-02-21",
+    "context": "ファミコン ディスクシステム",
+    "title": "ゼルダの伝説",
+    "body": "広い地上と地下迷宮を、自分で道を選びながら探索する。書き換えできるディスクカードを使い、冒険の途中を記録して続きから遊べた。何日もかけて一つの世界を攻略する遊び方を家庭用機に持ち込んだ。",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)"
+  },
+  {
+    "date": "1986-05-27",
+    "context": "ファミコン",
+    "title": "ドラゴンクエスト",
+    "body": "コマンドを選んで戦い、少しずつ強くなって竜王に挑む。パソコンで育ったRPGの仕組みを、ファミコンのコントローラーで遊べるように整理した。日本の家庭用ゲームでRPGが大きなジャンルになる出発点の一つ。",
+    "source": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)"
+  },
+  {
     "date": "1989",
     "context": "ゲームボーイ版",
     "title": "テトリス",
     "body": "短い時間でも遊べる落ちものパズルは携帯機と好相性。北米ではゲームボーイに同梱され、通信ケーブルがあれば二台での対戦もできた。",
     "source": "https://en.wikipedia.org/wiki/Tetris_(Game_Boy_video_game)"
+  },
+  {
+    "date": "1990-11-21",
+    "context": "スーパーファミコン",
+    "title": "スーパーマリオワールド",
+    "body": "スーパーファミコンと同じ日に発売。ヨッシーに乗る、マントで空を飛ぶなどの新しいアクションと、隠し道でつながる広いマップで、新しい本体の表現力を伝えた。",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_World"
   },
   {
     "date": "1991",
@@ -875,6 +903,13 @@ window.featuredGames = [
     "source": "https://en.wikipedia.org/wiki/Street_Fighter_II"
   },
   {
+    "date": "1992-08-27",
+    "context": "スーパーファミコン",
+    "title": "スーパーマリオカート",
+    "body": "画面を上下に分けて二人で同時に走れるレースゲーム。拡大・回転の表現で奥行きのあるコースを描き、アイテムで逆転できる作りが、腕前に差がある友人や家族との対戦を盛り上げた。",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_Kart"
+  },
+  {
     "date": "1996-02-27",
     "context": "ゲームボーイ",
     "title": "ポケットモンスター 赤・緑",
@@ -882,11 +917,39 @@ window.featuredGames = [
     "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue"
   },
   {
+    "date": "1996-03-22",
+    "context": "PlayStation",
+    "title": "バイオハザード",
+    "body": "洋館に閉じ込められ、限られた弾薬と回復アイテムでゾンビから逃げ延びる。固定カメラの映画的な画面と緊張感で、「サバイバルホラー」というジャンル名を広めた。",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  },
+  {
     "date": "1997",
     "context": "PlayStation",
     "title": "ファイナルファンタジーVII（FFVII）",
     "body": "国内のシリーズ本編がPlayStationに舞台を移した。CD-ROM三枚に収めた映像と物語は、シリーズのファンに、次に選ぶ本体としてPlayStationを意識させる理由になった。",
     "source": "https://en.wikipedia.org/wiki/Final_Fantasy_VII"
+  },
+  {
+    "date": "1997-12-23",
+    "context": "PlayStation",
+    "title": "グランツーリスモ",
+    "body": "実在の車を数多く収録し、走りの違いを細かく再現したドライビングゲーム。賞金で車を買い、チューンして大会に挑む。PlayStationを代表するシリーズになった。",
+    "source": "https://en.wikipedia.org/wiki/Gran_Turismo_(1997_video_game)"
+  },
+  {
+    "date": "1998-09-03",
+    "context": "PlayStation",
+    "title": "メタルギアソリッド",
+    "body": "敵に見つからないよう身を隠して進む「潜入」を3Dで描いた。ボイスと演出を多用した物語は、ゲームが映画に近い語り方をできることを示した。",
+    "source": "https://en.wikipedia.org/wiki/Metal_Gear_Solid"
+  },
+  {
+    "date": "1998-11-21",
+    "context": "NINTENDO64",
+    "title": "ゼルダの伝説 時のオカリナ",
+    "body": "敵に視点を合わせて戦う「注目」の仕組みで、3D空間での剣の戦いを分かりやすくした。この考え方は、のちの多くの3Dアクションゲームに取り入れられた。",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time"
   },
   {
     "date": "2001-10-22",
@@ -917,6 +980,13 @@ window.featuredGames = [
     "source": "https://en.wikipedia.org/wiki/Wii_Sports"
   },
   {
+    "date": "2007-12-01",
+    "context": "Wii",
+    "title": "Wii Fit",
+    "body": "板状のバランスWiiボードに乗り、ヨガや筋トレ、体重の記録をする。ゲーム機を、居間で毎日の健康管理に使う道具として売り込んだ。",
+    "source": "https://en.wikipedia.org/wiki/Wii_Fit"
+  },
+  {
     "date": "2008-03-27",
     "context": "PSP",
     "title": "モンスターハンターポータブル 2nd G",
@@ -924,11 +994,39 @@ window.featuredGames = [
     "source": "https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite"
   },
   {
+    "date": "2009-07-11",
+    "context": "ニンテンドーDS",
+    "title": "ドラゴンクエストIX 星空の守り人",
+    "body": "本体を閉じて持ち歩くと、近くのプレイヤーと自動でデータを交換できる「すれちがい通信」が話題になった。駅や繁華街にファンが集まる光景も生まれた。",
+    "source": "https://en.wikipedia.org/wiki/Dragon_Quest_IX"
+  },
+  {
+    "date": "2011-09-22",
+    "context": "PlayStation 3／Xbox 360",
+    "title": "DARK SOULS（ダークソウル）",
+    "body": "死んで覚える高い難しさと、つながった世界の作り込みで評価された。他のプレイヤーが残したメッセージや、協力・侵入といった緩やかなオンライン要素も特徴だ。",
+    "source": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)"
+  },
+  {
     "date": "2011-11-18",
     "context": "PC → 各機種",
     "title": "Minecraft（マインクラフト）",
     "body": "ブロックを掘って積み、自分だけの世界を組み立てる。開発中から有料で公開し、遊び手の声を受けて育てる手法でも注目された。のちに家庭用機・スマホにも広がり、学校の教材としても使われている。日付はPC版の正式版公開日。",
     "source": "https://en.wikipedia.org/wiki/Minecraft"
+  },
+  {
+    "date": "2013-09-17",
+    "context": "PlayStation 3／Xbox 360",
+    "title": "グランド・セフト・オートV",
+    "body": "三人の主人公を切り替えながら、巨大な都市を舞台に強盗計画を進める。オンラインモードは長く更新され続け、一本のソフトを何年も遊び続ける形の代表例になった。",
+    "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
+  },
+  {
+    "date": "2015-05-28",
+    "context": "Wii U",
+    "title": "スプラトゥーン",
+    "body": "インクを塗り合って陣地の広さを競う、四人対四人のシューティング。相手を倒すより塗ることが勝ちにつながるため、撃ち合いが苦手な人でもチームに貢献できた。",
+    "source": "https://en.wikipedia.org/wiki/Splatoon_(video_game)"
   },
   {
     "date": "2016-07-06",
@@ -957,6 +1055,20 @@ window.featuredGames = [
     "title": "あつまれ どうぶつの森",
     "body": "無人島で家を建て、島を飾り、オンラインで友人の島を訪ねる。外出が難しくなった時期と重なり、ゲームの中で会って過ごす場所として世界中で遊ばれた。",
     "source": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons"
+  },
+  {
+    "date": "2022-02-25",
+    "context": "PS5・PS4・Xbox・PC",
+    "title": "エルデンリング",
+    "body": "広い「狭間の地」を自由に進み、難しい強敵には寄り道で力をつけてから挑める。高い難度のアクションRPGに、オープンワールドの自由さを組み合わせて大ヒットした。",
+    "source": "https://en.wikipedia.org/wiki/Elden_Ring"
+  },
+  {
+    "date": "2024-09-06",
+    "context": "PlayStation 5",
+    "title": "ASTRO BOT",
+    "body": "小さなロボットを操る3Dアクション。DualSenseコントローラーの細かな振動や、押し込むと抵抗が変わるトリガーを生かし、触った感覚まで遊びの一部にした。",
+    "source": "https://en.wikipedia.org/wiki/Astro_Bot"
   },
   {
     "date": "2025-06-05",
