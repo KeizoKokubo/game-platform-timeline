@@ -899,7 +899,7 @@ window.featuredGames = [
     "sourceLabel": "The Strong（Google Arts & Culture）｜初期の家庭用ビデオゲーム"
   },
   {
-    "date": "1982",
+    "date": "1981-07-09",
     "context": "アーケード → ColecoVision",
     "title": "ドンキーコング",
     "body": "樽をよけて足場を登り、さらわれた女性を助ける。北米ではColecoVisionの同梱ソフトになり、アーケードの人気作を家でほぼそのまま遊べることが本体の売りになった。のちのマリオが「ジャンプマン」として初登場した作品でもある。",
